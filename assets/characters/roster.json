@@ -1,0 +1,322 @@
+{
+  "veteran": {
+    "display_name": "The Veteran",
+    "role": "Balanced military all-rounder",
+    "origin": "1960s (original timeline)",
+    "palette": [
+      "#58633B",
+      "#989B83",
+      "#242B29",
+      "#B66C42"
+    ],
+    "atlas": "res://assets/characters/veteran_atlas.png",
+    "source_sheet": "The Veteran_ Pixel-Art Sprite Atlas.png",
+    "frame_counts": {
+      "idle": 6,
+      "walk": 8,
+      "run": 7,
+      "jump": 6,
+      "shoot": 6,
+      "melee": 6,
+      "crouch": 4,
+      "reload": 6
+    },
+    "atlas_layout": {
+      "frame_size": [
+        64,
+        64
+      ],
+      "columns": 8,
+      "rows": [
+        "idle",
+        "walk",
+        "run",
+        "jump",
+        "shoot",
+        "melee",
+        "crouch",
+        "reload"
+      ]
+    }
+  },
+  "alex": {
+    "display_name": "Alex",
+    "role": "Agile modern sharpshooter",
+    "origin": "Modern day / 2026",
+    "palette": [
+      "#A62E32",
+      "#6A2528",
+      "#2B3039",
+      "#C08A67"
+    ],
+    "atlas": "res://assets/characters/alex_atlas.png",
+    "source_sheet": "alex spritesheet.jpg",
+    "frame_counts": {
+      "idle": 6,
+      "walk": 6,
+      "run": 6,
+      "jump": 6,
+      "shoot": 6,
+      "melee": 6,
+      "crouch": 6,
+      "reload": 6
+    },
+    "atlas_layout": {
+      "frame_size": [
+        64,
+        64
+      ],
+      "columns": 8,
+      "rows": [
+        "idle",
+        "walk",
+        "run",
+        "jump",
+        "shoot",
+        "melee",
+        "crouch",
+        "reload"
+      ]
+    }
+  },
+  "kael": {
+    "display_name": "Kael",
+    "role": "Deliberate warrior / protector",
+    "origin": "Medieval kingdom",
+    "palette": [
+      "#A7833F",
+      "#751E2D",
+      "#454A4D",
+      "#C2A16C"
+    ],
+    "atlas": "res://assets/characters/kael_atlas.png",
+    "source_sheet": "kael spritesheet.jpg",
+    "frame_counts": {
+      "idle": 6,
+      "walk": 6,
+      "run": 6,
+      "jump": 6,
+      "shoot": 6,
+      "melee": 6,
+      "crouch": 4,
+      "reload": 6
+    },
+    "atlas_layout": {
+      "frame_size": [
+        64,
+        64
+      ],
+      "columns": 8,
+      "rows": [
+        "idle",
+        "walk",
+        "run",
+        "jump",
+        "shoot",
+        "melee",
+        "crouch",
+        "reload"
+      ]
+    }
+  },
+  "ren": {
+    "display_name": "Ren",
+    "role": "Future precision operator",
+    "origin": "Far future",
+    "palette": [
+      "#142443",
+      "#1756A9",
+      "#18CDE4",
+      "#47505E"
+    ],
+    "atlas": "res://assets/characters/ren_atlas.png",
+    "source_sheet": "ren spritesheet.jpg",
+    "frame_counts": {
+      "idle": 6,
+      "walk": 6,
+      "run": 6,
+      "jump": 6,
+      "shoot": 6,
+      "melee": 6,
+      "crouch": 6,
+      "reload": 6
+    },
+    "atlas_layout": {
+      "frame_size": [
+        64,
+        64
+      ],
+      "columns": 8,
+      "rows": [
+        "idle",
+        "walk",
+        "run",
+        "jump",
+        "shoot",
+        "melee",
+        "crouch",
+        "reload"
+      ]
+    }
+  },
+  "veyr": {
+    "display_name": "Veyr",
+    "role": "Alien defector / specialist",
+    "origin": "Thren civilisation",
+    "palette": [
+      "#30206C",
+      "#6629A5",
+      "#9A4DE1",
+      "#29D9E7"
+    ],
+    "atlas": "res://assets/characters/veyr_atlas.png",
+    "source_sheet": "veyr.jpg",
+    "frame_counts": {
+      "idle": 6,
+      "walk": 6,
+      "run": 6,
+      "jump": 6,
+      "shoot": 6,
+      "melee": 6,
+      "crouch": 6,
+      "reload": 6
+    },
+    "atlas_layout": {
+      "frame_size": [
+        64,
+        64
+      ],
+      "columns": 8,
+      "rows": [
+        "idle",
+        "walk",
+        "run",
+        "jump",
+        "shoot",
+        "melee",
+        "crouch",
+        "reload"
+      ]
+    }
+  },
+  "mira": {
+    "display_name": "Mira",
+    "role": "Field engineer / inventor",
+    "origin": "2035",
+    "palette": [
+      "#E07A2F",
+      "#2E4C6B",
+      "#C49A8C",
+      "#F0B429"
+    ],
+    "atlas": "res://assets/characters/mira_atlas.png",
+    "source_sheet": "mira.jpg",
+    "frame_counts": {
+      "idle": 5,
+      "walk": 5,
+      "run": 5,
+      "jump": 5,
+      "shoot": 5,
+      "melee": 5,
+      "crouch": 5,
+      "reload": 5
+    },
+    "atlas_layout": {
+      "frame_size": [
+        64,
+        64
+      ],
+      "columns": 8,
+      "rows": [
+        "idle",
+        "walk",
+        "run",
+        "jump",
+        "shoot",
+        "melee",
+        "crouch",
+        "reload"
+      ]
+    }
+  },
+  "nyx": {
+    "display_name": "Nyx",
+    "role": "Covert operative / stealth",
+    "origin": "Covert conflict period",
+    "palette": [
+      "#56318B",
+      "#17161F",
+      "#41434C",
+      "#A780C6"
+    ],
+    "atlas": "res://assets/characters/nyx_atlas.png",
+    "source_sheet": "nyx.jpg",
+    "frame_counts": {
+      "idle": 6,
+      "walk": 6,
+      "run": 6,
+      "jump": 6,
+      "shoot": 6,
+      "melee": 6,
+      "crouch": 6,
+      "reload": 6
+    },
+    "atlas_layout": {
+      "frame_size": [
+        64,
+        64
+      ],
+      "columns": 8,
+      "rows": [
+        "idle",
+        "walk",
+        "run",
+        "jump",
+        "shoot",
+        "melee",
+        "crouch",
+        "reload"
+      ]
+    }
+  },
+  "mara": {
+    "display_name": "Mara",
+    "role": "Heavy infantry veteran",
+    "origin": "Modern war",
+    "palette": [
+      "#444B2D",
+      "#747A56",
+      "#292D32",
+      "#24BFC9"
+    ],
+    "atlas": "res://assets/characters/mara_atlas.png",
+    "source_sheet": "mara spritesheet.jpg",
+    "frame_counts": {
+      "idle": 6,
+      "walk": 6,
+      "run": 6,
+      "jump": 6,
+      "shoot": 6,
+      "melee": 6,
+      "crouch": 6,
+      "reload": 6
+    },
+    "atlas_layout": {
+      "frame_size": [
+        64,
+        64
+      ],
+      "columns": 8,
+      "rows": [
+        "idle",
+        "walk",
+        "run",
+        "jump",
+        "shoot",
+        "melee",
+        "crouch",
+        "reload"
+      ]
+    }
+  }
+}

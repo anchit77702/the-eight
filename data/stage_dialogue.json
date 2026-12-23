@@ -1,0 +1,2870 @@
+{
+  "earth": [
+    {
+      "stage": 1,
+      "source_title": "Streets of Ash",
+      "action_dialogue": [
+        {
+          "speaker": "ELIAS",
+          "text": "Stay behind the concrete barrier. Move when I say."
+        },
+        {
+          "speaker": "ALEX",
+          "text": "We have three on the roof and two crossing left. I can clear them."
+        },
+        {
+          "speaker": "ELIAS",
+          "text": "Clear the ones threatening the route. Leave the ones running away."
+        },
+        {
+          "speaker": "ALEX",
+          "text": "You always give a lecture while shooting?"
+        },
+        {
+          "speaker": "ELIAS",
+          "text": "Only when someone makes it necessary."
+        },
+        {
+          "speaker": "ALEX",
+          "text": "That thing is not going down to body shots!"
+        },
+        {
+          "speaker": "ELIAS",
+          "text": "Then stop shooting the body. Expose the joints."
+        },
+        {
+          "speaker": "IMANI, RADIO",
+          "text": "Disable its siege cannon. The evacuation route is the priority."
+        }
+      ],
+      "refuge_dialogue": [
+        {
+          "speaker": "ALEX",
+          "text": "You saved a lot of people up there. You didn’t even look pleased."
+        },
+        {
+          "speaker": "ELIAS",
+          "text": "Being alive is the reward. Applause is a distraction."
+        },
+        {
+          "speaker": "ALEX",
+          "text": "That is the bleakest thing anyone has ever said to me."
+        },
+        {
+          "speaker": "ELIAS",
+          "text": "Give it time."
+        },
+        {
+          "speaker": "ALEX",
+          "text": "I have someone waiting for me back home. I’m not planning to make this my whole life."
+        },
+        {
+          "speaker": "ELIAS",
+          "text": "Good. Remember that when the war tries to make itself your whole life."
+        },
+        {
+          "speaker": "MIRA, RADIO",
+          "text": "I found a military crate in the ticket office. Ammo components and a damaged med kit. Don’t waste either."
+        }
+      ],
+      "canonical_title": "Ashfall District"
+    },
+    {
+      "stage": 2,
+      "source_title": "Broken Towers",
+      "action_dialogue": [
+        {
+          "speaker": "ELIAS",
+          "text": "Check the ceiling before you cross. The building is still moving."
+        },
+        {
+          "speaker": "ALEX",
+          "text": "That is a very unpleasant sentence."
+        },
+        {
+          "speaker": "ELIAS",
+          "text": "It is a very unpleasant building."
+        },
+        {
+          "speaker": "IMANI, RADIO",
+          "text": "An alien relay is using the tower as a local sensor hub. It must be disabled."
+        },
+        {
+          "speaker": "ALEX",
+          "text": "I can hit the relay from the next roof."
+        },
+        {
+          "speaker": "ELIAS",
+          "text": "You can try. Tell us before you jump."
+        },
+        {
+          "speaker": "ALEX",
+          "text": "It keeps turning its armour to face me!"
+        },
+        {
+          "speaker": "ELIAS",
+          "text": "Mira said it tracks the largest movement. I’ll draw it. You take the exposed side."
+        }
+      ],
+      "refuge_dialogue": [
+        {
+          "speaker": "ALEX",
+          "text": "I did tell you before I jumped. Technically."
+        },
+        {
+          "speaker": "ELIAS",
+          "text": "You shouted “watch this” half a second before leaving the roof."
+        },
+        {
+          "speaker": "ALEX",
+          "text": "Still counts."
+        },
+        {
+          "speaker": "ELIAS",
+          "text": "Not in any report I ever signed."
+        },
+        {
+          "speaker": "MARA, RADIO",
+          "text": "You two done? I’ve got a road convoy moving and the city is getting louder."
+        },
+        {
+          "speaker": "ALEX",
+          "text": "You have a very cheerful voice, Mara."
+        },
+        {
+          "speaker": "MARA, RADIO",
+          "text": "I save cheerful for days without aliens."
+        }
+      ],
+      "canonical_title": "The Blackout Ward"
+    },
+    {
+      "stage": 3,
+      "source_title": "Red Crossway",
+      "action_dialogue": [
+        {
+          "speaker": "ALEX",
+          "text": "There are civilians pinned behind the bus."
+        },
+        {
+          "speaker": "ELIAS",
+          "text": "Then we make them a path. No shooting through the windows."
+        },
+        {
+          "speaker": "ALEX",
+          "text": "I know what a window is."
+        },
+        {
+          "speaker": "ELIAS",
+          "text": "I’m checking."
+        },
+        {
+          "speaker": "IMANI, RADIO",
+          "text": "The avenue sensor core is directing every nearby unit into the evacuation."
+        },
+        {
+          "speaker": "ALEX",
+          "text": "Finally, something with a glowing target."
+        },
+        {
+          "speaker": "ELIAS",
+          "text": "It’s aiming, not firing. Move on the pulse."
+        },
+        {
+          "speaker": "ALEX",
+          "text": "I can hit the lens when it tracks you."
+        }
+      ],
+      "refuge_dialogue": [
+        {
+          "speaker": "ALEX",
+          "text": "You could have told me you were using yourself as bait."
+        },
+        {
+          "speaker": "ELIAS",
+          "text": "You would have tried to be the bait."
+        },
+        {
+          "speaker": "ALEX",
+          "text": "Maybe I would have done it better."
+        },
+        {
+          "speaker": "ELIAS",
+          "text": "That is exactly why I didn’t ask."
+        },
+        {
+          "speaker": "MARA, RADIO",
+          "text": "The road is clear for a short window. You need to leave the city before the next drop wave."
+        },
+        {
+          "speaker": "ELIAS",
+          "text": "We are moving."
+        }
+      ],
+      "canonical_title": "Glass Market"
+    },
+    {
+      "stage": 4,
+      "source_title": "Highway to Green",
+      "action_dialogue": [
+        {
+          "speaker": "MARA, RADIO",
+          "text": "Vehicle’s yours. If you lose the engine, you walk the rest of the road."
+        },
+        {
+          "speaker": "ALEX",
+          "text": "I call driver. I have fast hands."
+        },
+        {
+          "speaker": "MARA, RADIO",
+          "text": "Fast hands don’t mean good brakes."
+        },
+        {
+          "speaker": "ELIAS",
+          "text": "I’ll drive. Alex, rear gun. Mira, watch the engine and call damage."
+        },
+        {
+          "speaker": "ALEX",
+          "text": "I am officially demoted to turret."
+        },
+        {
+          "speaker": "ELIAS",
+          "text": "You are officially alive to complain about it."
+        },
+        {
+          "speaker": "MIRA, RADIO",
+          "text": "Engine heat is climbing. Short bursts! Don’t waste ammunition on its front plate."
+        },
+        {
+          "speaker": "ALEX",
+          "text": "I can see the radiator vents! Taking the shot."
+        },
+        {
+          "speaker": "ELIAS",
+          "text": "Hold the vehicle straight. On my mark, cut left."
+        }
+      ],
+      "refuge_dialogue": [
+        {
+          "speaker": "MIRA",
+          "text": "The engine has one good hour left unless we replace the cooling line."
+        },
+        {
+          "speaker": "ALEX",
+          "text": "I can shoot a cooling line off another car."
+        },
+        {
+          "speaker": "MIRA",
+          "text": "That sentence is why you are not allowed near my tools."
+        },
+        {
+          "speaker": "ELIAS",
+          "text": "We will salvage one. We do not have to turn every problem into a gun problem."
+        },
+        {
+          "speaker": "ALEX",
+          "text": "I feel personally attacked."
+        },
+        {
+          "speaker": "MARA, RADIO",
+          "text": "Welcome to the greenbelt. The trees will hide you from the ships, but not from the things they planted here."
+        }
+      ],
+      "canonical_title": "Burnline Run"
+    },
+    {
+      "stage": 5,
+      "source_title": "Green Hell Border",
+      "action_dialogue": [
+        {
+          "speaker": "ALEX",
+          "text": "I thought the jungle would hide us."
+        },
+        {
+          "speaker": "ELIAS",
+          "text": "It hides everyone. Including things we haven’t seen yet."
+        },
+        {
+          "speaker": "MIRA, RADIO",
+          "text": "The growth is following buried power lines. Do not touch the violet roots."
+        },
+        {
+          "speaker": "ALEX",
+          "text": "That sounded extremely specific."
+        },
+        {
+          "speaker": "MIRA, RADIO",
+          "text": "I am learning from the number of times you ask questions after touching things."
+        },
+        {
+          "speaker": "ELIAS",
+          "text": "Keep moving. It wants us boxed against the roots."
+        },
+        {
+          "speaker": "ALEX",
+          "text": "Then I’m going to make it regret picking a narrow hallway."
+        }
+      ],
+      "refuge_dialogue": [
+        {
+          "speaker": "ALEX",
+          "text": "You lived alone for years, right? Didn’t you ever miss having people around?"
+        },
+        {
+          "speaker": "ELIAS",
+          "text": "Often. That doesn’t mean I knew how to ask them to stay."
+        },
+        {
+          "speaker": "ALEX",
+          "text": "That is depressing."
+        },
+        {
+          "speaker": "ELIAS",
+          "text": "You joke when you don’t know what to say."
+        },
+        {
+          "speaker": "ALEX",
+          "text": "And you get quiet when you do. Seems fair."
+        }
+      ],
+      "canonical_title": "Jungle Entry"
+    },
+    {
+      "stage": 6,
+      "source_title": "Canopy Route",
+      "action_dialogue": [
+        {
+          "speaker": "ALEX",
+          "text": "If this bridge breaks, I am blaming the person who built the bridge."
+        },
+        {
+          "speaker": "ELIAS",
+          "text": "The person who built it has been dead fifty years."
+        },
+        {
+          "speaker": "ALEX",
+          "text": "Then they cannot defend themselves. Excellent."
+        },
+        {
+          "speaker": "IMANI, RADIO",
+          "text": "An alien sensor node is linking the canopy patrols. Disable it and the next ridge will be less defended."
+        },
+        {
+          "speaker": "ELIAS",
+          "text": "Do not chase it off the edge. Wait until it commits to a dive."
+        },
+        {
+          "speaker": "ALEX",
+          "text": "That is a very slow way to be right."
+        }
+      ],
+      "refuge_dialogue": [
+        {
+          "speaker": "MIRA",
+          "text": "This station has sample containers from before the invasion. Some of the plant growth is not native."
+        },
+        {
+          "speaker": "ALEX",
+          "text": "So aliens are gardening now?"
+        },
+        {
+          "speaker": "MIRA",
+          "text": "They are modifying the ecosystem to feed their base network. That is not gardening."
+        },
+        {
+          "speaker": "ELIAS",
+          "text": "Can the samples help us?"
+        },
+        {
+          "speaker": "MIRA",
+          "text": "They can help us recognise what not to touch. I’ll call that a start."
+        }
+      ],
+      "canonical_title": "The Canopy Line"
+    },
+    {
+      "stage": 7,
+      "source_title": "Root Temple",
+      "action_dialogue": [
+        {
+          "speaker": "ELIAS",
+          "text": "This place was here long before the invasion."
+        },
+        {
+          "speaker": "MIRA",
+          "text": "The roots are new. The stone is old. Whatever grew through it is using the structure as an anchor."
+        },
+        {
+          "speaker": "ALEX",
+          "text": "Can we blow the anchor up?"
+        },
+        {
+          "speaker": "MIRA",
+          "text": "We can. I would prefer to know what it is anchored to first."
+        },
+        {
+          "speaker": "ELIAS",
+          "text": "Target the nodes when they draw power. Stay off the red-lit floor."
+        },
+        {
+          "speaker": "ALEX",
+          "text": "You say that like I planned to stand on it."
+        }
+      ],
+      "refuge_dialogue": [
+        {
+          "speaker": "ALEX",
+          "text": "We found a military map under an ancient shrine. That feels like a setup."
+        },
+        {
+          "speaker": "ELIAS",
+          "text": "Every map is a setup. It tells you where someone wants you to go."
+        },
+        {
+          "speaker": "MIRA",
+          "text": "This one shows a road that bypasses the base’s main guns. It also shows a sealed freight tunnel."
+        },
+        {
+          "speaker": "ELIAS",
+          "text": "We’ll take the road until it gives us a better reason not to."
+        }
+      ],
+      "canonical_title": "The Root Engine"
+    },
+    {
+      "stage": 8,
+      "source_title": "Smuggler Road",
+      "action_dialogue": [
+        {
+          "speaker": "MARA, RADIO",
+          "text": "You have one vehicle and three people who should not all be allowed near the steering wheel."
+        },
+        {
+          "speaker": "ALEX",
+          "text": "I feel that message was written for me."
+        },
+        {
+          "speaker": "MIRA",
+          "text": "It was written for you."
+        },
+        {
+          "speaker": "ELIAS",
+          "text": "I am driving. Same formation as before."
+        },
+        {
+          "speaker": "ALEX",
+          "text": "Rear gun ready. I promise not to drive with it."
+        },
+        {
+          "speaker": "MIRA",
+          "text": "The harpoon is attached to the rear axle! Shoot the cable anchor, not the bike."
+        },
+        {
+          "speaker": "ALEX",
+          "text": "Anchor in sight. Three, two, one—"
+        },
+        {
+          "speaker": "ELIAS",
+          "text": "Now! Cut right!"
+        }
+      ],
+      "refuge_dialogue": [
+        {
+          "speaker": "MIRA",
+          "text": "We have enough scrap for a radiator patch or two ammunition batches. Not both."
+        },
+        {
+          "speaker": "ALEX",
+          "text": "Ammunition keeps people alive."
+        },
+        {
+          "speaker": "ELIAS",
+          "text": "So does a vehicle that moves. What is the next road like?"
+        },
+        {
+          "speaker": "MIRA",
+          "text": "Full of alien sensors. I vote radiator first."
+        },
+        {
+          "speaker": "ALEX",
+          "text": "I hate that your answer makes sense."
+        }
+      ],
+      "canonical_title": "Green Mile Convoy"
+    },
+    {
+      "stage": 9,
+      "source_title": "Outer Foundry",
+      "action_dialogue": [
+        {
+          "speaker": "MIRA",
+          "text": "This plant is feeding the base and the growth network. Stop the lines, and the defenders lose repairs."
+        },
+        {
+          "speaker": "ELIAS",
+          "text": "Show us the safest switch."
+        },
+        {
+          "speaker": "MIRA",
+          "text": "There is no safe switch. There is a switch with less chance of exploding."
+        },
+        {
+          "speaker": "ALEX",
+          "text": "My favourite kind."
+        },
+        {
+          "speaker": "ELIAS",
+          "text": "Arms first! Every time it repairs, the plates reset."
+        },
+        {
+          "speaker": "MIRA",
+          "text": "Cut the feed belts, then hit the core."
+        }
+      ],
+      "refuge_dialogue": [
+        {
+          "speaker": "MIRA",
+          "text": "This system uses a version of my fabrication logic. It prioritises output and ignores who pays for it."
+        },
+        {
+          "speaker": "ALEX",
+          "text": "You did not build this alien factory."
+        },
+        {
+          "speaker": "MIRA",
+          "text": "I know. I still need to understand how they learned the design."
+        },
+        {
+          "speaker": "ELIAS",
+          "text": "Then we do that with the lights on and the facts written down."
+        }
+      ],
+      "canonical_title": "Outer Base - Perimeter"
+    },
+    {
+      "stage": 10,
+      "source_title": "Bio-Labs",
+      "action_dialogue": [
+        {
+          "speaker": "ALEX",
+          "text": "Tell me those are empty."
+        },
+        {
+          "speaker": "MIRA",
+          "text": "Some are empty. Some are asleep."
+        },
+        {
+          "speaker": "ALEX",
+          "text": "I liked it better when you said empty.”"
+        },
+        {
+          "speaker": "ELIAS",
+          "text": "No shots through glass unless you know what is behind it."
+        },
+        {
+          "speaker": "MIRA",
+          "text": "Its repair organ is connected to those tubes. Break the tubes first."
+        },
+        {
+          "speaker": "ALEX",
+          "text": "At last, a thing I’m allowed to shoot."
+        }
+      ],
+      "refuge_dialogue": [
+        {
+          "speaker": "MIRA",
+          "text": "The samples show they are testing how living tissue reacts to temporal energy."
+        },
+        {
+          "speaker": "ELIAS",
+          "text": "Can they use it on people?"
+        },
+        {
+          "speaker": "MIRA",
+          "text": "They already have. I cannot tell you how widespread it is."
+        },
+        {
+          "speaker": "ALEX",
+          "text": "Then let’s make sure there are no more samples."
+        },
+        {
+          "speaker": "MIRA",
+          "text": "Destroying everything would erase evidence. I’ll take copies and shut the system down."
+        }
+      ],
+      "canonical_title": "The Processing Halls"
+    },
+    {
+      "stage": 11,
+      "source_title": "Command Vault",
+      "action_dialogue": [
+        {
+          "speaker": "ELIAS",
+          "text": "A base like this does not run itself. Find the command spine."
+        },
+        {
+          "speaker": "ALEX",
+          "text": "Contact front, heavy armour."
+        },
+        {
+          "speaker": "MIRA",
+          "text": "The signal is sending reinforcements to the runway complex. They are protecting a launch route."
+        },
+        {
+          "speaker": "ELIAS",
+          "text": "Then we shut this base down and take the route."
+        },
+        {
+          "speaker": "ALEX",
+          "text": "Every time I get a clean shot, a shield comes up."
+        },
+        {
+          "speaker": "MIRA",
+          "text": "The command relays are powering it. Hit the relays in sequence."
+        }
+      ],
+      "refuge_dialogue": [
+        {
+          "speaker": "ALEX",
+          "text": "We shut down a whole base. I thought I would feel better."
+        },
+        {
+          "speaker": "ELIAS",
+          "text": "You are tired, and you know there are more of them. It is all right to feel both."
+        },
+        {
+          "speaker": "MIRA",
+          "text": "The map confirms the airbase has a launch vehicle capable of carrying us into the atmosphere."
+        },
+        {
+          "speaker": "ELIAS",
+          "text": "Then the next road is our route to it."
+        }
+      ],
+      "canonical_title": "The Buried Relay"
+    },
+    {
+      "stage": 12,
+      "source_title": "Armoured Route",
+      "action_dialogue": [
+        {
+          "speaker": "MARA, RADIO",
+          "text": "This is the third time you’ve borrowed a vehicle. Please return this one with all four wheels."
+        },
+        {
+          "speaker": "ALEX",
+          "text": "I make no promises about the paint."
+        },
+        {
+          "speaker": "ELIAS",
+          "text": "I drive. Alex covers the rear. Mira watches damage and calls hazards."
+        },
+        {
+          "speaker": "MIRA",
+          "text": "Road mine at the next turn. Brake on my mark."
+        },
+        {
+          "speaker": "ALEX",
+          "text": "Two turrets, one harpoon, frontal armour. That’s a nasty grocery list."
+        },
+        {
+          "speaker": "ELIAS",
+          "text": "Mira, mark the weak side. Alex, keep the harpoon off us."
+        },
+        {
+          "speaker": "MIRA",
+          "text": "Left-side cooling vents. Wait until it turns."
+        }
+      ],
+      "refuge_dialogue": [
+        {
+          "speaker": "MIRA",
+          "text": "The engine is intact. The front suspension is not. We can patch it, but it will not survive another road battle."
+        },
+        {
+          "speaker": "ALEX",
+          "text": "Good thing the next place has planes."
+        },
+        {
+          "speaker": "ELIAS",
+          "text": "Good thing we do not have to trust every joke as a plan."
+        },
+        {
+          "speaker": "MARA, RADIO",
+          "text": "Airbase perimeter is still active. You will have to fight your way in."
+        }
+      ],
+      "canonical_title": "Iron Road to the Airbase"
+    },
+    {
+      "stage": 13,
+      "source_title": "Runway Under Fire",
+      "action_dialogue": [
+        {
+          "speaker": "ELIAS",
+          "text": "Aircraft first. If the runways are destroyed, we do not get another chance."
+        },
+        {
+          "speaker": "ALEX",
+          "text": "There are soldiers at the tower."
+        },
+        {
+          "speaker": "MIRA",
+          "text": "And a generator beside them. If we cut it, the shutters open."
+        },
+        {
+          "speaker": "ALEX",
+          "text": "It’s walking its aim across the ground. We need to move between the bursts."
+        },
+        {
+          "speaker": "ELIAS",
+          "text": "Move on my signal. Do not run in a straight line."
+        }
+      ],
+      "refuge_dialogue": [
+        {
+          "speaker": "MIRA",
+          "text": "This aircraft was modified to carry an anchor device. I can make it fly; I cannot promise it will enjoy the trip."
+        },
+        {
+          "speaker": "ALEX",
+          "text": "As long as it flies before it catches fire."
+        },
+        {
+          "speaker": "ELIAS",
+          "text": "We will be in it. We have a personal interest in the difference."
+        },
+        {
+          "speaker": "MARA, RADIO",
+          "text": "The next hangar is the flight deck. Secure it and keep the aircraft intact."
+        }
+      ],
+      "canonical_title": "Airbase Assault"
+    },
+    {
+      "stage": 14,
+      "source_title": "Flight Deck Lockdown",
+      "action_dialogue": [
+        {
+          "speaker": "MIRA",
+          "text": "The ship is ready. The hangar is not."
+        },
+        {
+          "speaker": "ALEX",
+          "text": "I can pull the fuel line."
+        },
+        {
+          "speaker": "MIRA",
+          "text": "You can touch absolutely nothing on the fuel line."
+        },
+        {
+          "speaker": "ELIAS",
+          "text": "Alex, secure the door. Mira, disarm the charges. I’ll cover both."
+        },
+        {
+          "speaker": "ELIAS",
+          "text": "Keep it away from the fuel tanks!"
+        },
+        {
+          "speaker": "ALEX",
+          "text": "Taking its left arm. Mira, now!"
+        },
+        {
+          "speaker": "MIRA",
+          "text": "Charges disabled. Hit the power pack on its back!"
+        }
+      ],
+      "refuge_dialogue": [
+        {
+          "speaker": "ALEX",
+          "text": "We’re actually leaving the planet."
+        },
+        {
+          "speaker": "ELIAS",
+          "text": "We are trying to reach a ship. Let’s not romanticise the dangerous part."
+        },
+        {
+          "speaker": "MIRA",
+          "text": "You can argue after we reach the aircraft. I need two minutes to lock the anchor to the frame."
+        },
+        {
+          "speaker": "ALEX",
+          "text": "I’ll guard the door. I can do standing still if the situation becomes sufficiently insulting."
+        }
+      ],
+      "canonical_title": "Flight Deck Lockdown"
+    },
+    {
+      "stage": 15,
+      "source_title": "Airport Breakout",
+      "action_dialogue": [
+        {
+          "speaker": "ELIAS",
+          "text": "We drive to the ramp. No detours."
+        },
+        {
+          "speaker": "ALEX",
+          "text": "I have the left flank."
+        },
+        {
+          "speaker": "MIRA",
+          "text": "The anchor is secured. If the carrier jolts too hard, the stabiliser may disconnect."
+        },
+        {
+          "speaker": "ELIAS",
+          "text": "Then we keep the ride smooth."
+        },
+        {
+          "speaker": "ALEX",
+          "text": "This is a runway under alien fire. Smooth is ambitious."
+        },
+        {
+          "speaker": "MIRA",
+          "text": "Rear left wheel is damaged. If it goes, we lose the carrier."
+        },
+        {
+          "speaker": "ALEX",
+          "text": "I’ll take the drones. Driver, hold the centre line."
+        },
+        {
+          "speaker": "ELIAS",
+          "text": "I am holding it. Stop shooting the runway lights!"
+        }
+      ],
+      "refuge_dialogue": [
+        {
+          "speaker": "ALEX",
+          "text": "I have officially driven a car into a spaceship. I’m counting that as a life achievement."
+        },
+        {
+          "speaker": "MIRA",
+          "text": "It is a cargo aircraft with an orbital engine package. Spaceship” is not the technical name."
+        },
+        {
+          "speaker": "ALEX",
+          "text": "I’m still counting it."
+        },
+        {
+          "speaker": "ELIAS",
+          "text": "Check your weapon and your ammunition. From here, every mistake is harder to repair."
+        },
+        {
+          "speaker": "MIRA",
+          "text": "The next refuge is the aft service compartment. I’ll set up a field bench once we’re clear of the first interceptors."
+        }
+      ],
+      "canonical_title": "Airport Breakout"
+    },
+    {
+      "stage": 16,
+      "source_title": "Lift-Off Under Fire",
+      "action_dialogue": [
+        {
+          "speaker": "MIRA",
+          "text": "Engines are holding. Do not let anything touch the left nacelle."
+        },
+        {
+          "speaker": "ALEX",
+          "text": "I can see three interceptors behind us."
+        },
+        {
+          "speaker": "ELIAS",
+          "text": "Prioritise the ones lining up a shot. Leave the distant ones."
+        },
+        {
+          "speaker": "MARA, RADIO",
+          "text": "You have ten minutes before the atmosphere becomes too thin for a normal emergency landing."
+        },
+        {
+          "speaker": "ALEX",
+          "text": "That feels like information we could have used earlier."
+        },
+        {
+          "speaker": "ELIAS",
+          "text": "Watch the marker, not the projectile. Move when it commits."
+        },
+        {
+          "speaker": "ALEX",
+          "text": "Lead craft in the crosshair. Taking it."
+        }
+      ],
+      "refuge_dialogue": [
+        {
+          "speaker": "MIRA",
+          "text": "We have a loose coolant coupling. I need scrap and one power cell to stabilise it."
+        },
+        {
+          "speaker": "ALEX",
+          "text": "I have a power cell. I was saving it for my gun."
+        },
+        {
+          "speaker": "ELIAS",
+          "text": "Keep it. The plane is what gets us to the ship."
+        },
+        {
+          "speaker": "ALEX",
+          "text": "I was afraid you’d say that."
+        },
+        {
+          "speaker": "ELIAS",
+          "text": "Save it for a situation where it saves a life. That may still be a gun."
+        }
+      ],
+      "canonical_title": "Climb Through Fire"
+    },
+    {
+      "stage": 17,
+      "source_title": "Atmospheric Intercept",
+      "action_dialogue": [
+        {
+          "speaker": "ALEX",
+          "text": "I can see the fleet. There are more ships than stars."
+        },
+        {
+          "speaker": "ELIAS",
+          "text": "Then count the ones trying to kill us, not the ones we cannot reach yet."
+        },
+        {
+          "speaker": "MIRA",
+          "text": "The anchor is matching the mothership’s shield frequency. The closer we get, the stronger the signal."
+        },
+        {
+          "speaker": "ALEX",
+          "text": "That sounds good."
+        },
+        {
+          "speaker": "MIRA",
+          "text": "It also makes the aircraft easier for the enemy to track."
+        },
+        {
+          "speaker": "ELIAS",
+          "text": "It is targeting the signal. Use decoy flares now!"
+        },
+        {
+          "speaker": "ALEX",
+          "text": "Flares out. I’ve got its missile pod."
+        }
+      ],
+      "refuge_dialogue": [
+        {
+          "speaker": "MIRA",
+          "text": "The anchor is working. It is also broadcasting us like a lighthouse."
+        },
+        {
+          "speaker": "ALEX",
+          "text": "Could we turn it off?"
+        },
+        {
+          "speaker": "MIRA",
+          "text": "Then we lose the only way through the mothership’s shield."
+        },
+        {
+          "speaker": "ELIAS",
+          "text": "So we protect it. One more reason to keep your shots controlled."
+        },
+        {
+          "speaker": "ALEX",
+          "text": "I am beginning to miss the road."
+        }
+      ],
+      "canonical_title": "The Atmospheric Wall"
+    },
+    {
+      "stage": 18,
+      "source_title": "Cloudline Break",
+      "action_dialogue": [
+        {
+          "speaker": "ALEX",
+          "text": "That thing is the size of a country."
+        },
+        {
+          "speaker": "ELIAS",
+          "text": "Don’t let the size tell you what to do. Find a piece of it that can break."
+        },
+        {
+          "speaker": "MIRA",
+          "text": "The anchor has found a weak point in the shield. We have one window to cross."
+        },
+        {
+          "speaker": "ALEX",
+          "text": "Then we use it now."
+        },
+        {
+          "speaker": "ELIAS",
+          "text": "Fire when the shield folds. Save the ammunition when it’s bright."
+        },
+        {
+          "speaker": "ALEX",
+          "text": "I have the timing. Three bursts, then move."
+        }
+      ],
+      "refuge_dialogue": [
+        {
+          "speaker": "MIRA",
+          "text": "We are on the Crown. I cannot repair the aircraft from here; the next route is on foot."
+        },
+        {
+          "speaker": "ALEX",
+          "text": "I’m going to miss it."
+        },
+        {
+          "speaker": "ELIAS",
+          "text": "You can miss a vehicle after we are not standing in a vacuum lock."
+        },
+        {
+          "speaker": "MIRA",
+          "text": "The Space crew is somewhere inside. Their beacon is moving toward the Loom."
+        },
+        {
+          "speaker": "ELIAS",
+          "text": "Then we move toward it."
+        }
+      ],
+      "canonical_title": "The Nation Above"
+    },
+    {
+      "stage": 19,
+      "source_title": "Breach to the Crown",
+      "action_dialogue": [
+        {
+          "speaker": "ALEX",
+          "text": "I can hear fighting through the hull."
+        },
+        {
+          "speaker": "ELIAS",
+          "text": "That means the other team is still alive. It does not mean they are winning."
+        },
+        {
+          "speaker": "MIRA",
+          "text": "I have a route through maintenance. The lift is sealed from the far side."
+        },
+        {
+          "speaker": "ALEX",
+          "text": "Then we open the far side."
+        },
+        {
+          "speaker": "ELIAS",
+          "text": "Stay clear of the moving pistons!"
+        },
+        {
+          "speaker": "ALEX",
+          "text": "Going for its control pack."
+        },
+        {
+          "speaker": "MIRA",
+          "text": "I can open the lift after the pack is down."
+        }
+      ],
+      "refuge_dialogue": [
+        {
+          "speaker": "MIRA",
+          "text": "There are civilians aboard. The ship is not just a weapon."
+        },
+        {
+          "speaker": "ALEX",
+          "text": "They live inside the thing that is trying to erase us?"
+        },
+        {
+          "speaker": "ELIAS",
+          "text": "Some people live inside a system without choosing what it does."
+        },
+        {
+          "speaker": "ALEX",
+          "text": "We do not have time to rescue the whole ship."
+        },
+        {
+          "speaker": "ELIAS",
+          "text": "No. But we can choose not to make the ones in front of us our enemies."
+        }
+      ],
+      "canonical_title": "Outer Industrial Ward"
+    },
+    {
+      "stage": 20,
+      "source_title": "The Loom Threshold",
+      "action_dialogue": [
+        {
+          "speaker": "IMANI, RADIO",
+          "text": "Both teams, confirm visual."
+        },
+        {
+          "speaker": "ELIAS",
+          "text": "Earth team, four alive. We made the bridge."
+        },
+        {
+          "speaker": "KAEL",
+          "text": "Space team, four alive. The gate is open, but the chamber is already changing."
+        },
+        {
+          "speaker": "ALEX",
+          "text": "I was promised a bigger reunion."
+        },
+        {
+          "speaker": "NYX",
+          "text": "Try not to ruin this one with a joke."
+        },
+        {
+          "speaker": "VEYR",
+          "text": "The Loom has begun the Second Dawn. There may be no second opening."
+        },
+        {
+          "speaker": "REN",
+          "text": "I have one interrupt sequence. Outcome probability uncertain."
+        },
+        {
+          "speaker": "MARA",
+          "text": "That is not the most reassuring briefing."
+        },
+        {
+          "speaker": "MIRA",
+          "text": "It is the most honest one."
+        },
+        {
+          "speaker": "VAELOR",
+          "text": "You stand inside the end of my people’s grief and call it an invasion. You have a future. We were left with a memory."
+        },
+        {
+          "speaker": "VEYR",
+          "text": "You were left with a loss. You chose to turn it into another world’s death."
+        },
+        {
+          "speaker": "VAELOR",
+          "text": "And you chose to help us build the road here."
+        },
+        {
+          "speaker": "VEYR",
+          "text": "Yes. That is why I am standing here to stop it."
+        },
+        {
+          "speaker": "ELIAS",
+          "text": "Whatever you lost, you do not get to decide that everyone else must lose their world to pay for it."
+        },
+        {
+          "speaker": "VAELOR",
+          "text": "Then stop me, soldier. Let history judge whose loss was acceptable."
+        },
+        {
+          "speaker": "REN",
+          "text": "First node is unstable. Mira, the anchor can overload it."
+        },
+        {
+          "speaker": "MIRA",
+          "text": "Can overload it, yes. Can do it safely, no."
+        },
+        {
+          "speaker": "ALEX",
+          "text": "I vote for the option that keeps us alive."
+        },
+        {
+          "speaker": "MIRA",
+          "text": "Then keep the drones off me."
+        },
+        {
+          "speaker": "KAEL",
+          "text": "The floor changes beneath us!"
+        },
+        {
+          "speaker": "NYX",
+          "text": "Do not follow the false corridor. Follow the light along the railing."
+        },
+        {
+          "speaker": "MARA",
+          "text": "I have the left side. Keep the centre clear!"
+        },
+        {
+          "speaker": "ELIAS",
+          "text": "Nobody moves alone. Call your route."
+        },
+        {
+          "speaker": "REN",
+          "text": "Now! The Loom is between states. This is the only opening."
+        },
+        {
+          "speaker": "VEYR",
+          "text": "I am cutting the navigation spine. If I fail, the rewrite resumes."
+        },
+        {
+          "speaker": "NYX",
+          "text": "You do not get to make that sacrifice without telling us where the blast will go."
+        },
+        {
+          "speaker": "VEYR",
+          "text": "The blast goes through the core. It will not follow the maintenance route."
+        },
+        {
+          "speaker": "KAEL",
+          "text": "Then we hold that route for you."
+        },
+        {
+          "speaker": "MIRA",
+          "text": "Anchor locked!"
+        },
+        {
+          "speaker": "ELIAS",
+          "text": "All units, clear the core!"
+        },
+        {
+          "speaker": "VAELOR",
+          "text": "You have stopped the restoration. You have not restored what was already changed."
+        },
+        {
+          "speaker": "ELIAS",
+          "text": "Then we deal with what remains."
+        }
+      ],
+      "refuge_dialogue": [
+        {
+          "speaker": "ALEX",
+          "text": "We won, right? The big machine is quiet. The aliens are not shooting at us. That counts as winning."
+        },
+        {
+          "speaker": "REN",
+          "text": "The immediate overwrite has stopped. The temporal pulse had already propagated beyond the chamber."
+        },
+        {
+          "speaker": "MIRA",
+          "text": "Records are changing. Whole dates are vanishing from Aegis databases."
+        },
+        {
+          "speaker": "MARA",
+          "text": "Tell me that is the machine failing, not the universe."
+        },
+        {
+          "speaker": "REN",
+          "text": "I cannot distinguish those possibilities yet."
+        },
+        {
+          "speaker": "KAEL",
+          "text": "Then we shall not pretend certainty. We will find the next duty when it becomes clear."
+        },
+        {
+          "speaker": "NYX",
+          "text": "The records show other crises. Different histories. Different wars."
+        },
+        {
+          "speaker": "VEYR",
+          "text": "One world faces an invasion unlike the Choir’s. Another is consumed by the dead. A future Earth is approaching a world war that will destroy it."
+        },
+        {
+          "speaker": "ALEX",
+          "text": "How many?"
+        },
+        {
+          "speaker": "IMANI",
+          "text": "We do not know. We have saved one future, not the whole timeline."
+        },
+        {
+          "speaker": "ELIAS",
+          "text": "Then we do not go home and call it finished. We find the fractures, one by one."
+        },
+        {
+          "speaker": "MARA",
+          "text": "And this time we tell each other what we know, even when it makes the choice harder."
+        },
+        {
+          "speaker": "REN",
+          "text": "I can build a sequence of likely fractures, but it will not be a guaranteed order."
+        },
+        {
+          "speaker": "MIRA",
+          "text": "We prepare for one route at a time. We craft what we can. We do not waste the resources we have left."
+        },
+        {
+          "speaker": "KAEL",
+          "text": "Then let the next mission be chosen with open eyes."
+        },
+        {
+          "speaker": "NYX",
+          "text": "And no one decides alone."
+        },
+        {
+          "speaker": "VEYR",
+          "text": "I will guide you through the alien signals. I cannot undo what I helped start. I can help prevent what comes next."
+        },
+        {
+          "speaker": "ELIAS",
+          "text": "That is enough for the next step. Not forgiveness. A step."
+        },
+        {
+          "speaker": "IMANI",
+          "text": "We cannot repair every history at once. The anchor can stabilise only one route at a time. Choose the first fracture, then return for the next."
+        },
+        {
+          "speaker": "ALEX",
+          "text": "So we save them one world at a time."
+        },
+        {
+          "speaker": "MARA",
+          "text": "Until there are no more worlds asking."
+        },
+        {
+          "speaker": "ELIAS",
+          "text": "No. Until the timeline can stand without us."
+        }
+      ],
+      "canonical_title": "Loom Approach"
+    }
+  ],
+  "space": [
+    {
+      "stage": 1,
+      "source_title": "Lower Approach",
+      "action_dialogue": [
+        {
+          "speaker": "KAEL",
+          "text": "The road is built for speed and offers no honourable cover."
+        },
+        {
+          "speaker": "NYX",
+          "text": "Cover is whatever prevents you from being shot."
+        },
+        {
+          "speaker": "REN",
+          "text": "The forward bridge has a high probability of collapse under the truck’s weight."
+        },
+        {
+          "speaker": "VEYR",
+          "text": "Then the bridge is not our route. There is an old maintenance ramp to the left."
+        },
+        {
+          "speaker": "NYX",
+          "text": "Cable anchor on the right. I can shoot it when you straighten out."
+        },
+        {
+          "speaker": "KAEL",
+          "text": "Tell me when. I will hold the wheel steady."
+        }
+      ],
+      "refuge_dialogue": [
+        {
+          "speaker": "REN",
+          "text": "We have enough parts for a repair or a short ammunition batch. Not both."
+        },
+        {
+          "speaker": "NYX",
+          "text": "Repair the steering first. A perfect shot is useless if the vehicle cannot reach the next turn."
+        },
+        {
+          "speaker": "KAEL",
+          "text": "I agree with the assassin. This is a strange day."
+        },
+        {
+          "speaker": "VEYR",
+          "text": "It will not be the last strange thing you agree on."
+        }
+      ],
+      "canonical_title": "The Approach Route"
+    },
+    {
+      "stage": 2,
+      "source_title": "Ridgeway Convoy",
+      "action_dialogue": [
+        {
+          "speaker": "KAEL",
+          "text": "I have defended a gate with less difficulty than this road."
+        },
+        {
+          "speaker": "NYX",
+          "text": "A gate normally has the courtesy to stay in one place."
+        },
+        {
+          "speaker": "REN",
+          "text": "Road surface ahead is failing. Brake before the yellow markers, not at them."
+        },
+        {
+          "speaker": "VEYR",
+          "text": "Those markers are a human invention. I dislike that they are useful."
+        },
+        {
+          "speaker": "NYX",
+          "text": "Mines are visible. Shoot the units placing them, not every mine."
+        },
+        {
+          "speaker": "KAEL",
+          "text": "I can clear the left barricade."
+        },
+        {
+          "speaker": "REN",
+          "text": "On my mark. Three, two, one."
+        }
+      ],
+      "refuge_dialogue": [
+        {
+          "speaker": "KAEL",
+          "text": "I thought a road was a promise between two places."
+        },
+        {
+          "speaker": "NYX",
+          "text": "It is a suggestion made by whoever survived building it."
+        },
+        {
+          "speaker": "REN",
+          "text": "The airbase is less than two kilometres away. Its defences are active."
+        },
+        {
+          "speaker": "VEYR",
+          "text": "I know their relay pattern. That should help us enter."
+        },
+        {
+          "speaker": "NYX",
+          "text": "You know a great many things you have not told us."
+        },
+        {
+          "speaker": "VEYR",
+          "text": "Yes. I will tell you what we need before we enter the base."
+        }
+      ],
+      "canonical_title": "Runway Supply Route"
+    },
+    {
+      "stage": 3,
+      "source_title": "Perimeter in Flames",
+      "action_dialogue": [
+        {
+          "speaker": "NYX",
+          "text": "The watchtower is active. I can reach the console through the service trench."
+        },
+        {
+          "speaker": "KAEL",
+          "text": "I can draw their fire."
+        },
+        {
+          "speaker": "NYX",
+          "text": "Do not draw fire until I am clear."
+        },
+        {
+          "speaker": "REN",
+          "text": "The security grid has a twelve-second blind interval after each power surge."
+        },
+        {
+          "speaker": "VEYR",
+          "text": "The Choir copied the airbase’s controller. The pattern is not alien, only repurposed."
+        },
+        {
+          "speaker": "KAEL",
+          "text": "Its armour is thick. I will keep it facing me."
+        },
+        {
+          "speaker": "NYX",
+          "text": "Do that. Ren, count down the power surge."
+        },
+        {
+          "speaker": "REN",
+          "text": "Blind interval begins in three, two, one."
+        }
+      ],
+      "refuge_dialogue": [
+        {
+          "speaker": "KAEL",
+          "text": "You crossed the open trench while I drew its fire."
+        },
+        {
+          "speaker": "NYX",
+          "text": "You followed the plan. That is not the same as trusting me."
+        },
+        {
+          "speaker": "KAEL",
+          "text": "It is a beginning."
+        },
+        {
+          "speaker": "REN",
+          "text": "The hangar system needs two control keys. One is in the depot; the other is inside the aircraft shelter."
+        },
+        {
+          "speaker": "VEYR",
+          "text": "I can reach the depot terminal. I should explain why I recognise its encryption before you ask."
+        },
+        {
+          "speaker": "NYX",
+          "text": "You can explain while your hands are visible."
+        }
+      ],
+      "canonical_title": "Perimeter and Hangars"
+    },
+    {
+      "stage": 4,
+      "source_title": "Hangar Breach",
+      "action_dialogue": [
+        {
+          "speaker": "REN",
+          "text": "The launch craft is functional. The hangar system is not."
+        },
+        {
+          "speaker": "VEYR",
+          "text": "The lock is a Choir pattern. I can open it."
+        },
+        {
+          "speaker": "NYX",
+          "text": "Then say what the code does before using it."
+        },
+        {
+          "speaker": "VEYR",
+          "text": "It disables the hangar’s internal defence. It does not open the Loom or grant fleet command."
+        },
+        {
+          "speaker": "KAEL",
+          "text": "Good. We proceed with one truth at a time."
+        },
+        {
+          "speaker": "NYX",
+          "text": "Keep it away from the fuel cells."
+        },
+        {
+          "speaker": "KAEL",
+          "text": "I will draw it to the reinforced floor."
+        },
+        {
+          "speaker": "REN",
+          "text": "I am opening the lock on your mark."
+        }
+      ],
+      "refuge_dialogue": [
+        {
+          "speaker": "VEYR",
+          "text": "This craft will carry us into the fleet. We will not be able to return to the airbase once we launch."
+        },
+        {
+          "speaker": "KAEL",
+          "text": "A gate that closes behind us. I understand that kind of commitment."
+        },
+        {
+          "speaker": "NYX",
+          "text": "You understand the symbol. Let’s see whether you understand the fuel gauge."
+        },
+        {
+          "speaker": "REN",
+          "text": "We have enough supplies for the atmosphere run if we stop wasting shots."
+        }
+      ],
+      "canonical_title": "Launch Control"
+    },
+    {
+      "stage": 5,
+      "source_title": "Lift-Off Under Fire",
+      "action_dialogue": [
+        {
+          "speaker": "REN",
+          "text": "Hold a shallow climb. The atmospheric turbulence is stronger near the cloud wall."
+        },
+        {
+          "speaker": "KAEL",
+          "text": "I can hold a sword line. A cloud line is new to me."
+        },
+        {
+          "speaker": "NYX",
+          "text": "Then do not challenge it to a duel."
+        },
+        {
+          "speaker": "VEYR",
+          "text": "The interceptors are tracking the engine emissions. Short, controlled bursts."
+        },
+        {
+          "speaker": "REN",
+          "text": "Move on the lock tone. Do not turn toward the missile."
+        },
+        {
+          "speaker": "KAEL",
+          "text": "I can see the lead craft. Its wing is exposed."
+        },
+        {
+          "speaker": "NYX",
+          "text": "Fire when it crosses the nose."
+        }
+      ],
+      "refuge_dialogue": [
+        {
+          "speaker": "KAEL",
+          "text": "The earth is becoming very small."
+        },
+        {
+          "speaker": "NYX",
+          "text": "That is usually what happens when you leave it."
+        },
+        {
+          "speaker": "REN",
+          "text": "A patrol field ahead is denser than predicted."
+        },
+        {
+          "speaker": "VEYR",
+          "text": "The fleet is searching for the anchor signal. They know something changed."
+        },
+        {
+          "speaker": "NYX",
+          "text": "Then we make sure they cannot stop the change we need."
+        }
+      ],
+      "canonical_title": "Atmospheric Defence"
+    },
+    {
+      "stage": 6,
+      "source_title": "Atmospheric Intercept",
+      "action_dialogue": [
+        {
+          "speaker": "KAEL",
+          "text": "The debris moves like stones in a river."
+        },
+        {
+          "speaker": "REN",
+          "text": "They follow orbital paths. The apparent randomness is not random."
+        },
+        {
+          "speaker": "NYX",
+          "text": "Can your model tell us which one hits us first?"
+        },
+        {
+          "speaker": "REN",
+          "text": "It can tell us which has the highest current probability."
+        },
+        {
+          "speaker": "VEYR",
+          "text": "A deeply reassuring phrase."
+        },
+        {
+          "speaker": "NYX",
+          "text": "Missile pod is exposed on the underside."
+        },
+        {
+          "speaker": "REN",
+          "text": "Bank left on the next pulse. I’ll call the window."
+        },
+        {
+          "speaker": "KAEL",
+          "text": "Call it."
+        }
+      ],
+      "refuge_dialogue": [
+        {
+          "speaker": "REN",
+          "text": "My prediction was correct because we acted on it, not because it was guaranteed."
+        },
+        {
+          "speaker": "KAEL",
+          "text": "A distinction my old commanders would have disliked."
+        },
+        {
+          "speaker": "NYX",
+          "text": "Commanders dislike any sentence that makes them responsible for a decision."
+        },
+        {
+          "speaker": "VEYR",
+          "text": "In the Choir, we called uncertainty a weakness. That is how the wrong order became sacred."
+        },
+        {
+          "speaker": "REN",
+          "text": "Then we will call it what it is: information we do not yet have."
+        }
+      ],
+      "canonical_title": "The Burning Exosphere"
+    },
+    {
+      "stage": 7,
+      "source_title": "Cloudline Break",
+      "action_dialogue": [
+        {
+          "speaker": "VEYR",
+          "text": "The gate is not designed to stop a ship. It is designed to force it to signal its identity."
+        },
+        {
+          "speaker": "NYX",
+          "text": "Then we do not signal."
+        },
+        {
+          "speaker": "REN",
+          "text": "The anchor has a narrow frequency match. We can cross during the shield fold."
+        },
+        {
+          "speaker": "KAEL",
+          "text": "Tell me when to hold and when to move."
+        },
+        {
+          "speaker": "REN",
+          "text": "Bright means sealed. Amber means it is folding. Wait for amber."
+        },
+        {
+          "speaker": "NYX",
+          "text": "I can reach the sensor if it turns toward the craft."
+        },
+        {
+          "speaker": "VEYR",
+          "text": "It will. It cannot ignore a false navigation ping."
+        }
+      ],
+      "refuge_dialogue": [
+        {
+          "speaker": "KAEL",
+          "text": "We have crossed the boundary between air and space."
+        },
+        {
+          "speaker": "NYX",
+          "text": "And now the doors have fewer handles."
+        },
+        {
+          "speaker": "VEYR",
+          "text": "The next three sectors require us to move from ship to ship. Each ship carries a piece of the fleet’s formation control."
+        },
+        {
+          "speaker": "REN",
+          "text": "Destroying those nodes should open a route to the asteroid belt."
+        }
+      ],
+      "canonical_title": "Into the Fleet"
+    },
+    {
+      "stage": 8,
+      "source_title": "Escort Fleet",
+      "action_dialogue": [
+        {
+          "speaker": "KAEL",
+          "text": "There is no ground beneath us."
+        },
+        {
+          "speaker": "NYX",
+          "text": "There is a wall. Treat it as the ground until it stops being one."
+        },
+        {
+          "speaker": "REN",
+          "text": "The ship is about to separate from its escort. We have four minutes before the docking clamps release."
+        },
+        {
+          "speaker": "VEYR",
+          "text": "The clamp control is behind the gun deck. The Choir expects an assault from the forward lock."
+        },
+        {
+          "speaker": "NYX",
+          "text": "I’ll take the hull path. Kael, keep it facing inward."
+        },
+        {
+          "speaker": "KAEL",
+          "text": "I will not leave you exposed."
+        },
+        {
+          "speaker": "NYX",
+          "text": "You won’t. You’ll keep it busy."
+        }
+      ],
+      "refuge_dialogue": [
+        {
+          "speaker": "KAEL",
+          "text": "You gave the order quickly."
+        },
+        {
+          "speaker": "NYX",
+          "text": "I gave a clear plan. That is not the same as being fearless."
+        },
+        {
+          "speaker": "KAEL",
+          "text": "You are not the only one who fears a failed promise."
+        },
+        {
+          "speaker": "NYX",
+          "text": "Then perhaps we should stop confusing fear with weakness."
+        },
+        {
+          "speaker": "REN",
+          "text": "The escort’s formation data points to two more linked ships."
+        }
+      ],
+      "canonical_title": "Escort to Escort"
+    },
+    {
+      "stage": 9,
+      "source_title": "Frigate Crowns",
+      "action_dialogue": [
+        {
+          "speaker": "REN",
+          "text": "This ship is issuing coordinated firing commands to the escort group."
+        },
+        {
+          "speaker": "VEYR",
+          "text": "The relay uses a Choir command cipher. I can decode it."
+        },
+        {
+          "speaker": "NYX",
+          "text": "You can read it aloud while I watch your hands."
+        },
+        {
+          "speaker": "VEYR",
+          "text": "That is fair."
+        },
+        {
+          "speaker": "KAEL",
+          "text": "If the relay controls the guns, we should disable it before taking the bridge."
+        },
+        {
+          "speaker": "REN",
+          "text": "Relay one is down. Two more remain."
+        },
+        {
+          "speaker": "NYX",
+          "text": "I’m cutting the power trunk. Kael, keep the guards away."
+        }
+      ],
+      "refuge_dialogue": [
+        {
+          "speaker": "VEYR",
+          "text": "I used to write navigation summaries for ships like this. Some were sent before the Choir had decided what Earth would become."
+        },
+        {
+          "speaker": "REN",
+          "text": "Do you know which orders were changed later?"
+        },
+        {
+          "speaker": "VEYR",
+          "text": "Not all of them. I will mark what I know and what I do not know."
+        },
+        {
+          "speaker": "NYX",
+          "text": "That will help more than a clean story."
+        },
+        {
+          "speaker": "KAEL",
+          "text": "And we will judge what you did from the truth, not a convenient omission."
+        }
+      ],
+      "canonical_title": "The Patrol Fleet"
+    },
+    {
+      "stage": 10,
+      "source_title": "Destroyer Chain",
+      "action_dialogue": [
+        {
+          "speaker": "NYX",
+          "text": "Three ships, three nodes, one timer. I hate neat plans."
+        },
+        {
+          "speaker": "REN",
+          "text": "The formation will break if the nodes are disabled within the same cycle."
+        },
+        {
+          "speaker": "KAEL",
+          "text": "Then we move together."
+        },
+        {
+          "speaker": "VEYR",
+          "text": "The third node is on the exposed spine. The ship will try to rotate while you cross it."
+        },
+        {
+          "speaker": "REN",
+          "text": "It is moving through the bridge. Hit the node before it reconnects."
+        },
+        {
+          "speaker": "NYX",
+          "text": "I’m across. Kael, keep the bridge clear."
+        }
+      ],
+      "refuge_dialogue": [
+        {
+          "speaker": "KAEL",
+          "text": "Three ships defeated, and yet the fleet remains."
+        },
+        {
+          "speaker": "NYX",
+          "text": "We were asked to break the road, not end the war in ten minutes."
+        },
+        {
+          "speaker": "REN",
+          "text": "The asteroid belt ahead contains a major ship that may control the next shield layer."
+        },
+        {
+          "speaker": "VEYR",
+          "text": "A mining vessel called the Sovereign Sable. It is larger than the escorts and carries the records we need."
+        }
+      ],
+      "canonical_title": "The Broken Formation"
+    },
+    {
+      "stage": 11,
+      "source_title": "Shardfield",
+      "action_dialogue": [
+        {
+          "speaker": "REN",
+          "text": "The belt’s movement is not fully predictable. We must leave a margin for error."
+        },
+        {
+          "speaker": "NYX",
+          "text": "You sound almost comfortable with that."
+        },
+        {
+          "speaker": "REN",
+          "text": "I am practising."
+        },
+        {
+          "speaker": "KAEL",
+          "text": "Then I shall practise not asking the stones to stand still."
+        },
+        {
+          "speaker": "VEYR",
+          "text": "Its armour follows the rock. Strike when it exposes the inner plates."
+        },
+        {
+          "speaker": "NYX",
+          "text": "I can reach the side platform. Cover me."
+        }
+      ],
+      "refuge_dialogue": [
+        {
+          "speaker": "NYX",
+          "text": "I found a sealed cache. It has enough power cells for a shield or a repair."
+        },
+        {
+          "speaker": "REN",
+          "text": "We will need a repair before the major ship."
+        },
+        {
+          "speaker": "KAEL",
+          "text": "Then we preserve the shield materials for the fight itself."
+        },
+        {
+          "speaker": "VEYR",
+          "text": "The Sovereign Sable is ahead. Its outer guns have gone silent, but silence is not safety."
+        }
+      ],
+      "canonical_title": "Shard Current"
+    },
+    {
+      "stage": 12,
+      "source_title": "The Blind Drift",
+      "action_dialogue": [
+        {
+          "speaker": "NYX",
+          "text": "The scanner keeps returning empty space where I can see machinery."
+        },
+        {
+          "speaker": "VEYR",
+          "text": "The ship uses a refractive screen. It bends the scan around the hull."
+        },
+        {
+          "speaker": "REN",
+          "text": "Then we track the interference instead of the target."
+        },
+        {
+          "speaker": "KAEL",
+          "text": "A strange way to hunt an enemy."
+        },
+        {
+          "speaker": "REN",
+          "text": "Look for the distortion edge. Its weapon bends light differently from the hull."
+        },
+        {
+          "speaker": "NYX",
+          "text": "Found it. I have the flank."
+        }
+      ],
+      "refuge_dialogue": [
+        {
+          "speaker": "VEYR",
+          "text": "The major ship’s records will show why the Crown needs so much material."
+        },
+        {
+          "speaker": "REN",
+          "text": "And if the records are incomplete?"
+        },
+        {
+          "speaker": "VEYR",
+          "text": "Then I will tell you which parts I recognise and which parts are guesswork."
+        },
+        {
+          "speaker": "NYX",
+          "text": "That is the first useful promise you’ve made."
+        }
+      ],
+      "canonical_title": "The Black Drift"
+    },
+    {
+      "stage": 13,
+      "source_title": "Sovereign: Main Deck",
+      "action_dialogue": [
+        {
+          "speaker": "KAEL",
+          "text": "This vessel has streets. It is not merely a weapon."
+        },
+        {
+          "speaker": "VEYR",
+          "text": "It carries the people the Choir claims it is saving."
+        },
+        {
+          "speaker": "NYX",
+          "text": "And it carries the weapons used to erase someone else. Both facts can be true."
+        },
+        {
+          "speaker": "REN",
+          "text": "The production system has three linked controls. We can shut it down one section at a time."
+        },
+        {
+          "speaker": "KAEL",
+          "text": "I will hold the central passage."
+        },
+        {
+          "speaker": "NYX",
+          "text": "Do not hold it alone. I’m taking the upper gantry."
+        }
+      ],
+      "refuge_dialogue": [
+        {
+          "speaker": "REN",
+          "text": "The records say the ship’s internal population is counted as part of its stability model."
+        },
+        {
+          "speaker": "VEYR",
+          "text": "The leadership calls the ship a nation. The cost of that idea is that everyone aboard becomes a resource."
+        },
+        {
+          "speaker": "KAEL",
+          "text": "A ruler may protect a people without owning them."
+        },
+        {
+          "speaker": "NYX",
+          "text": "Now you sound like a rebel."
+        },
+        {
+          "speaker": "KAEL",
+          "text": "I sound like someone who has seen a ruler fail."
+        }
+      ],
+      "canonical_title": "Breach Deck"
+    },
+    {
+      "stage": 14,
+      "source_title": "Sovereign: Engine Cathedral",
+      "action_dialogue": [
+        {
+          "speaker": "REN",
+          "text": "The output pulses every twelve seconds. Move during the drop, not the surge."
+        },
+        {
+          "speaker": "VEYR",
+          "text": "The Choir trained its engineers to treat this engine as sacred."
+        },
+        {
+          "speaker": "NYX",
+          "text": "That makes it easier to guard, not more holy."
+        },
+        {
+          "speaker": "KAEL",
+          "text": "We can respect the work without accepting the purpose."
+        },
+        {
+          "speaker": "REN",
+          "text": "Wait for the trough. Hit the regulator when the lights dim."
+        },
+        {
+          "speaker": "VEYR",
+          "text": "That timing is correct. I have seen it from the other side."
+        }
+      ],
+      "refuge_dialogue": [
+        {
+          "speaker": "VEYR",
+          "text": "I passed through this engine’s sister chamber before I defected. I knew its output could support the anchor. I did not know the full intended cost."
+        },
+        {
+          "speaker": "REN",
+          "text": "What did you suspect?"
+        },
+        {
+          "speaker": "VEYR",
+          "text": "Enough to ask. Not enough to stop it. I stayed because I hoped to find a safer answer."
+        },
+        {
+          "speaker": "NYX",
+          "text": "Hope can become a very convenient reason to wait."
+        },
+        {
+          "speaker": "VEYR",
+          "text": "I know."
+        }
+      ],
+      "canonical_title": "Reactor District"
+    },
+    {
+      "stage": 15,
+      "source_title": "Sovereign: Command Spine",
+      "action_dialogue": [
+        {
+          "speaker": "NYX",
+          "text": "The archive paths are layered. If we open the wrong one, the system deletes the record."
+        },
+        {
+          "speaker": "REN",
+          "text": "I can identify the highest-probability route, but the false markers are trained to mimic it."
+        },
+        {
+          "speaker": "VEYR",
+          "text": "I can read the command cipher. I will call every uncertainty."
+        },
+        {
+          "speaker": "KAEL",
+          "text": "Then we act together, and none of us conceals a risk from the rest."
+        },
+        {
+          "speaker": "REN",
+          "text": "The false path has no reflected power line. Follow the live one."
+        },
+        {
+          "speaker": "NYX",
+          "text": "Opening the archive now."
+        }
+      ],
+      "refuge_dialogue": [
+        {
+          "speaker": "VEYR",
+          "text": "The records confirm that Aruun is gone from the history we inhabit. They also confirm that dissent existed."
+        },
+        {
+          "speaker": "KAEL",
+          "text": "Then the Choir’s choice was not inevitable."
+        },
+        {
+          "speaker": "REN",
+          "text": "No choice is inevitable simply because the model has been built around it."
+        },
+        {
+          "speaker": "NYX",
+          "text": "We have enough data. Now we need a way out."
+        }
+      ],
+      "canonical_title": "Command and Escape"
+    },
+    {
+      "stage": 16,
+      "source_title": "Breach and Burn",
+      "action_dialogue": [
+        {
+          "speaker": "REN",
+          "text": "The ship is shedding power. It will not remain stable for long."
+        },
+        {
+          "speaker": "NYX",
+          "text": "Then stop predicting and launch."
+        },
+        {
+          "speaker": "REN",
+          "text": "Launching now."
+        },
+        {
+          "speaker": "KAEL",
+          "text": "We leave the ship before it breaks."
+        },
+        {
+          "speaker": "VEYR",
+          "text": "The Crown is ahead. The route is open because we broke the fleet’s coordination."
+        },
+        {
+          "speaker": "NYX",
+          "text": "I have its flank. Keep the shuttle level."
+        },
+        {
+          "speaker": "KAEL",
+          "text": "The launch rail is breaking apart!"
+        },
+        {
+          "speaker": "REN",
+          "text": "Five seconds to clear the debris. Hold course."
+        }
+      ],
+      "refuge_dialogue": [
+        {
+          "speaker": "KAEL",
+          "text": "A ship that large could be a kingdom in itself."
+        },
+        {
+          "speaker": "VEYR",
+          "text": "It is. That is why the crew will not all be soldiers."
+        },
+        {
+          "speaker": "NYX",
+          "text": "We are not here to kill every person inside it. We are here to stop the Loom."
+        },
+        {
+          "speaker": "REN",
+          "text": "The Earth team’s anchor signal is approaching. We must keep the route open until they arrive."
+        }
+      ],
+      "canonical_title": "Debris Escape"
+    },
+    {
+      "stage": 17,
+      "source_title": "Crown: Nation Hull",
+      "action_dialogue": [
+        {
+          "speaker": "KAEL",
+          "text": "There are homes here."
+        },
+        {
+          "speaker": "NYX",
+          "text": "And a checkpoint between us and the core. We can avoid the homes and still disable it."
+        },
+        {
+          "speaker": "VEYR",
+          "text": "The people who live here were told the Second Dawn would restore their world. Few have been told what Earth would lose."
+        },
+        {
+          "speaker": "REN",
+          "text": "Then the records must reach them if we survive."
+        },
+        {
+          "speaker": "KAEL",
+          "text": "Hold the avenue. I will keep the guard line occupied."
+        },
+        {
+          "speaker": "NYX",
+          "text": "I’m disabling the barrier controls, not the residential power."
+        }
+      ],
+      "refuge_dialogue": [
+        {
+          "speaker": "NYX",
+          "text": "I used to think a secret only mattered to the people who held it."
+        },
+        {
+          "speaker": "VEYR",
+          "text": "The Choir’s secret has been used to direct an entire civilisation."
+        },
+        {
+          "speaker": "KAEL",
+          "text": "Then people deserve to know what they are being asked to sacrifice."
+        },
+        {
+          "speaker": "REN",
+          "text": "If we can transmit the archive without activating the Loom early, we should."
+        }
+      ],
+      "canonical_title": "Shadow Hull"
+    },
+    {
+      "stage": 18,
+      "source_title": "Archive of Ash",
+      "action_dialogue": [
+        {
+          "speaker": "REN",
+          "text": "These files show several competing explanations for the original catastrophe."
+        },
+        {
+          "speaker": "VEYR",
+          "text": "The leadership preserved the versions that supported restoration. Others were sealed."
+        },
+        {
+          "speaker": "NYX",
+          "text": "So the truth was not lost. It was sorted."
+        },
+        {
+          "speaker": "KAEL",
+          "text": "A ruler who controls memory can command the living long after the battle ends."
+        },
+        {
+          "speaker": "REN",
+          "text": "The looping corridor repeats three lights. The real path has a fourth."
+        },
+        {
+          "speaker": "VEYR",
+          "text": "I can open the sealed index."
+        },
+        {
+          "speaker": "NYX",
+          "text": "Then do it where we can see what you change."
+        }
+      ],
+      "refuge_dialogue": [
+        {
+          "speaker": "VEYR",
+          "text": "The Choir knew the plan would erase another civilisation. It argued that the loss was necessary."
+        },
+        {
+          "speaker": "KAEL",
+          "text": "That is the argument of every ruler who cannot bear to admit there is no clean victory."
+        },
+        {
+          "speaker": "REN",
+          "text": "The archive gives us the control sequence. It does not tell us what happens after the pulse."
+        },
+        {
+          "speaker": "NYX",
+          "text": "We plan for the known danger. We do not invent certainty for the unknown one."
+        }
+      ],
+      "canonical_title": "Nation Hull"
+    },
+    {
+      "stage": 19,
+      "source_title": "Loom Access",
+      "action_dialogue": [
+        {
+          "speaker": "TESH-VAAL",
+          "text": "Veyr. I wondered whether the humans would trust you with the route."
+        },
+        {
+          "speaker": "VEYR",
+          "text": "They trust that I will tell the truth now. They do not pretend the past is clean."
+        },
+        {
+          "speaker": "TESH-VAAL",
+          "text": "You helped make Earth an anchor. You do not get to erase the price by changing sides."
+        },
+        {
+          "speaker": "VEYR",
+          "text": "I am not asking to erase it. I am here to stop the next world from paying it."
+        },
+        {
+          "speaker": "KAEL",
+          "text": "Stand aside. This choice does not belong to you alone."
+        },
+        {
+          "speaker": "TESH-VAAL",
+          "text": "The Choir has survived because someone was willing to choose."
+        },
+        {
+          "speaker": "NYX",
+          "text": "It has survived by hiding the people who disagreed."
+        },
+        {
+          "speaker": "REN",
+          "text": "Its attacks repeat after each phase shift. Read the markers, then move."
+        },
+        {
+          "speaker": "VEYR",
+          "text": "I know the control spine. I will open it."
+        }
+      ],
+      "refuge_dialogue": [
+        {
+          "speaker": "REN",
+          "text": "The Loom is active. It has begun the overwrite sequence."
+        },
+        {
+          "speaker": "VEYR",
+          "text": "If the core is destroyed, the pulse will still travel through the system."
+        },
+        {
+          "speaker": "NYX",
+          "text": "Then there is no perfect way out. There is only the choice in front of us."
+        },
+        {
+          "speaker": "KAEL",
+          "text": "We must make it with every fact we have, not the facts we wish we had."
+        }
+      ],
+      "canonical_title": "The Unwritten Deck"
+    },
+    {
+      "stage": 20,
+      "source_title": "The Chronal Loom",
+      "action_dialogue": [
+        {
+          "speaker": "IMANI, RADIO",
+          "text": "Both teams, confirm visual."
+        },
+        {
+          "speaker": "ELIAS",
+          "text": "Earth team, four alive. We made the bridge."
+        },
+        {
+          "speaker": "KAEL",
+          "text": "Space team, four alive. The gate is open, but the chamber is already changing."
+        },
+        {
+          "speaker": "ALEX",
+          "text": "I was promised a bigger reunion."
+        },
+        {
+          "speaker": "NYX",
+          "text": "Try not to ruin this one with a joke."
+        },
+        {
+          "speaker": "VEYR",
+          "text": "The Loom has begun the Second Dawn. There may be no second opening."
+        },
+        {
+          "speaker": "REN",
+          "text": "I have one interrupt sequence. Outcome probability uncertain."
+        },
+        {
+          "speaker": "MARA",
+          "text": "That is not the most reassuring briefing."
+        },
+        {
+          "speaker": "MIRA",
+          "text": "It is the most honest one."
+        },
+        {
+          "speaker": "VAELOR",
+          "text": "You stand inside the end of my people’s grief and call it an invasion. You have a future. We were left with a memory."
+        },
+        {
+          "speaker": "VEYR",
+          "text": "You were left with a loss. You chose to turn it into another world’s death."
+        },
+        {
+          "speaker": "VAELOR",
+          "text": "And you chose to help us build the road here."
+        },
+        {
+          "speaker": "VEYR",
+          "text": "Yes. That is why I am standing here to stop it."
+        },
+        {
+          "speaker": "ELIAS",
+          "text": "Whatever you lost, you do not get to decide that everyone else must lose their world to pay for it."
+        },
+        {
+          "speaker": "VAELOR",
+          "text": "Then stop me, soldier. Let history judge whose loss was acceptable."
+        },
+        {
+          "speaker": "REN",
+          "text": "First node is unstable. Mira, the anchor can overload it."
+        },
+        {
+          "speaker": "MIRA",
+          "text": "Can overload it, yes. Can do it safely, no."
+        },
+        {
+          "speaker": "ALEX",
+          "text": "I vote for the option that keeps us alive."
+        },
+        {
+          "speaker": "MIRA",
+          "text": "Then keep the drones off me."
+        },
+        {
+          "speaker": "KAEL",
+          "text": "The floor changes beneath us!"
+        },
+        {
+          "speaker": "NYX",
+          "text": "Do not follow the false corridor. Follow the light along the railing."
+        },
+        {
+          "speaker": "MARA",
+          "text": "I have the left side. Keep the centre clear!"
+        },
+        {
+          "speaker": "ELIAS",
+          "text": "Nobody moves alone. Call your route."
+        },
+        {
+          "speaker": "REN",
+          "text": "Now! The Loom is between states. This is the only opening."
+        },
+        {
+          "speaker": "VEYR",
+          "text": "I am cutting the navigation spine. If I fail, the rewrite resumes."
+        },
+        {
+          "speaker": "NYX",
+          "text": "You do not make that sacrifice without telling us where the blast will go."
+        },
+        {
+          "speaker": "VEYR",
+          "text": "The blast goes through the core. It will not follow the maintenance route."
+        },
+        {
+          "speaker": "KAEL",
+          "text": "Then we hold that route for you."
+        },
+        {
+          "speaker": "MIRA",
+          "text": "Anchor locked!"
+        },
+        {
+          "speaker": "ELIAS",
+          "text": "All units, clear the core!"
+        },
+        {
+          "speaker": "VAELOR",
+          "text": "You have stopped the restoration. You have not restored what was already changed."
+        },
+        {
+          "speaker": "ELIAS",
+          "text": "Then we deal with what remains."
+        }
+      ],
+      "refuge_dialogue": [
+        {
+          "speaker": "ALEX",
+          "text": "We won, right? The machine is quiet. The aliens aren’t shooting at us. That counts as winning."
+        },
+        {
+          "speaker": "REN",
+          "text": "The immediate overwrite has stopped. The temporal pulse had already propagated beyond the chamber."
+        },
+        {
+          "speaker": "MIRA",
+          "text": "Records are changing. Whole dates are vanishing from Aegis databases."
+        },
+        {
+          "speaker": "MARA",
+          "text": "Tell me that is the machine failing, not the universe."
+        },
+        {
+          "speaker": "REN",
+          "text": "I cannot distinguish those possibilities yet."
+        },
+        {
+          "speaker": "KAEL",
+          "text": "Then we will not pretend certainty. We will find the next duty when it becomes clear."
+        },
+        {
+          "speaker": "NYX",
+          "text": "The records show other crises. Different histories. Different wars."
+        },
+        {
+          "speaker": "VEYR",
+          "text": "One world faces an invasion unlike the Choir’s. Another is consumed by the dead. A future Earth is approaching a world war that will destroy it."
+        },
+        {
+          "speaker": "ALEX",
+          "text": "How many?"
+        },
+        {
+          "speaker": "IMANI",
+          "text": "We do not know. We have saved one future, not the whole timeline."
+        },
+        {
+          "speaker": "ELIAS",
+          "text": "Then we do not go home and call it finished. We find the fractures, one by one."
+        },
+        {
+          "speaker": "MARA",
+          "text": "And this time we tell each other what we know, even when it makes the choice harder."
+        },
+        {
+          "speaker": "REN",
+          "text": "I can build a sequence of likely fractures, but it will not be a guaranteed order."
+        },
+        {
+          "speaker": "MIRA",
+          "text": "We prepare for one route at a time. We craft what we can. We do not waste the resources we have left."
+        },
+        {
+          "speaker": "KAEL",
+          "text": "Then let the next mission be chosen with open eyes."
+        },
+        {
+          "speaker": "NYX",
+          "text": "And no one decides alone."
+        },
+        {
+          "speaker": "VEYR",
+          "text": "I will guide you through the alien signals. I cannot undo what I helped start. I can help prevent what comes next."
+        },
+        {
+          "speaker": "ELIAS",
+          "text": "That is enough for the next step. Not forgiveness. A step."
+        },
+        {
+          "speaker": "IMANI",
+          "text": "We cannot repair every history at once. The anchor can stabilise only one route at a time. Choose the first fracture, then return for the next."
+        },
+        {
+          "speaker": "ALEX",
+          "text": "So we save them one world at a time."
+        },
+        {
+          "speaker": "MARA",
+          "text": "Until there are no more worlds asking."
+        },
+        {
+          "speaker": "ELIAS",
+          "text": "Until the timeline can stand without us."
+        }
+      ],
+      "canonical_title": "First Cantor Vaelor"
+    }
+  ],
+  "briefing_dialogue": [
+    {
+      "speaker": "IMANI",
+      "text": "You have been taken from different points in time. I will not pretend that is a small thing. You are here because a temporal system has put our world in danger, and you have each lived through a kind of failure we need to understand."
+    },
+    {
+      "speaker": "MARA",
+      "text": "You mean we were convenient."
+    },
+    {
+      "speaker": "IMANI",
+      "text": "I mean you were reachable, capable and willing to make a choice after hearing the risk. I will tell you what we know. I will also tell you what we do not know."
+    },
+    {
+      "speaker": "REN",
+      "text": "Then start with the uncertainty. What does the enemy want?"
+    },
+    {
+      "speaker": "IMANI",
+      "text": "We know they are targeting communications, power and military coordination. We know a ship in their fleet is generating a temporal signature linked to Project Janus. We do not yet know the final purpose."
+    },
+    {
+      "speaker": "VEYR",
+      "text": "I know the name of the operation. The Choir calls it the Second Dawn."
+    },
+    {
+      "speaker": "ALEX",
+      "text": "And you thought to mention that now?"
+    },
+    {
+      "speaker": "VEYR",
+      "text": "I have not yet told you what it means. I will not hide that I served the fleet, but I will not pretend you have reason to trust me."
+    },
+    {
+      "speaker": "NYX",
+      "text": "At least he understands the difference between a fact and a plea."
+    },
+    {
+      "speaker": "KAEL",
+      "text": "What oath do you ask of us?"
+    },
+    {
+      "speaker": "IMANI",
+      "text": "None that binds your conscience. I ask you to fight to keep Earth from being overwritten. You may challenge an order. You may ask why. You may not conceal a danger from the people who must face it with you."
+    },
+    {
+      "speaker": "ELIAS",
+      "text": "Good. Then we begin with the map and the evacuation routes."
+    },
+    {
+      "speaker": "MIRA",
+      "text": "And supplies. If you expect us to cross an occupied world, I need benches, salvage and time to make what the factories no longer provide."
+    },
+    {
+      "speaker": "IMANI",
+      "text": "You will have safe pockets between sectors. They are not infinite. Once you move forward, the route behind you will be sealed."
+    },
+    {
+      "speaker": "ALEX",
+      "text": "No backtracking?"
+    },
+    {
+      "speaker": "IMANI",
+      "text": "No farming a cleared route while the next one collapses. Every round of ammunition and every medical kit will matter."
+    },
+    {
+      "speaker": "MARA",
+      "text": "At least that sounds like a battlefield, not a briefing room fantasy."
+    },
+    {
+      "speaker": "IMANI",
+      "text": "Earth crew: Elias, Alex, Mira and Mara. Your objectives are the ground bases, the road network, and the airbase needed to launch the anchor craft."
+    },
+    {
+      "speaker": "IMANI",
+      "text": "Space crew: Kael, Ren, Veyr and Nyx. Your objectives are the fleet’s command relays, escort ships, the Sovereign Sable and the Crown of Silence."
+    },
+    {
+      "speaker": "ALEX",
+      "text": "You put the old soldier and the heavy veteran together, and me with the engineer. That is either brilliant or cruel."
+    },
+    {
+      "speaker": "MARA",
+      "text": "I am not anyone’s babysitter."
+    },
+    {
+      "speaker": "ELIAS",
+      "text": "Good. I am not asking you to be one."
+    },
+    {
+      "speaker": "MIRA",
+      "text": "Alex, if you touch my fabrication kit without asking, I will remove your fingers from the inventory list."
+    },
+    {
+      "speaker": "ALEX",
+      "text": "I like her. She is the only one who threatened me with paperwork."
+    },
+    {
+      "speaker": "KAEL",
+      "text": "I will not be led by a hidden blade."
+    },
+    {
+      "speaker": "NYX",
+      "text": "I have no interest in leading you. I have an interest in you not shouting at guards while I’m trying to open their door."
+    },
+    {
+      "speaker": "REN",
+      "text": "Veyr and I will need to verify the fleet data. His knowledge is useful but biased by his history."
+    },
+    {
+      "speaker": "VEYR",
+      "text": "Your predictions are useful but biased by the future you remember."
+    },
+    {
+      "speaker": "REN",
+      "text": "That is a fair objection."
+    },
+    {
+      "speaker": "IMANI",
+      "text": "Your pairings are not verdicts. They are responsibilities. You will disagree. Make the disagreement useful."
+    }
+  ],
+  "ending_dialogue": [
+    {
+      "speaker": "TECHNICIAN",
+      "text": "We have a mismatch in every archive. The alien invasion is absent from some versions. In others, the invasion never began, but the wars that created Aegis never happened either."
+    },
+    {
+      "speaker": "IMANI",
+      "text": "Give me something stable."
+    },
+    {
+      "speaker": "TECHNICIAN",
+      "text": "The Eight. Their physical markers remain. Their historical records do not."
+    },
+    {
+      "speaker": "REN",
+      "text": "The anchor kept us outside the rewrite, but the pulse changed what the anchor points to."
+    },
+    {
+      "speaker": "MARA",
+      "text": "Say that in words people use."
+    },
+    {
+      "speaker": "REN",
+      "text": "We remember a world that no longer has a single history."
+    },
+    {
+      "speaker": "ALEX",
+      "text": "What happened to my partner? What happened to the people I left?"
+    },
+    {
+      "speaker": "MIRA",
+      "text": "I’m checking the records. Don’t assume a name match means the same life happened."
+    },
+    {
+      "speaker": "TECHNICIAN",
+      "text": "We have eight anchor records, but their history files disagree. I am opening them one by one. Nothing in these records changes what you remember; it changes what this timeline says happened."
+    },
+    {
+      "speaker": "ALEX",
+      "text": "My partner is alive. The address is right. But the record says we never met. We are strangers in this history."
+    },
+    {
+      "speaker": "ELIAS",
+      "text": "That is a loss, even if the person is still there."
+    },
+    {
+      "speaker": "ALEX",
+      "text": "I know. I won’t ask them to remember a life this world never gave them. I just needed to know they were alive."
+    },
+    {
+      "speaker": "KAEL",
+      "text": "Avarr survived the siege in this record. The gate held. But eighteen years later, a temporal plague crossed the eastern provinces and the kingdom collapsed. The people I left at the bridge have different names in the archive."
+    },
+    {
+      "speaker": "REN",
+      "text": "My city’s evacuation failure is absent from the new record. Instead, the history has a continental war beginning in 2479. The final forecast says it will destroy organised human civilisation. My future has not been repaired. It has been replaced with a different disaster."
+    },
+    {
+      "speaker": "VEYR",
+      "text": "Aruun remains absent from most Thren history. Yet a new branch shows no Choir and a different alien fleet approaching Thren space. The loss is still there, but the war we stopped is no longer the only threat to my people."
+    },
+    {
+      "speaker": "MIRA",
+      "text": "My fabrication project never passed its first trial in one version of the record. In another, a medical network built from similar design is linked to a fever outbreak that causes the dead to move again. I cannot tell whether my work caused it or whether the pulse connected events that were never connected before."
+    },
+    {
+      "speaker": "NYX",
+      "text": "Blackwater Annex does not exist in the revised record. The detainees are listed as never having been taken, but the people I remember saving have different lives. Another signal is coming from an intelligence conflict that is about to turn into a world war. The archive calls it inevitable. I do not trust that word."
+    },
+    {
+      "speaker": "MARA",
+      "text": "The Halden report says the convoy withdrew before the civilians reached the corridor. In one record they were lost; in another, they were evacuated under a different unit. My choice still happened in my memory, but there is no single history left that proves what I did."
+    },
+    {
+      "speaker": "TECHNICIAN",
+      "text": "One signal comes from a world under attack by an alien species unlike the Choir. Another comes from a city where the dead are moving. A third is a future Earth on the brink of a war that will destroy it. A fourth comes from a medieval world under a temporal plague."
+    },
+    {
+      "speaker": "MARA",
+      "text": "So we won the battle and inherited four more disasters."
+    },
+    {
+      "speaker": "IMANI",
+      "text": "At least four. The fractures are still spreading."
+    },
+    {
+      "speaker": "ELIAS",
+      "text": "What happened to my family?"
+    },
+    {
+      "speaker": "TECHNICIAN",
+      "text": "We found a family record in the rewritten 2026. Their names match the people in your original records, but your own birth date is now listed as 2026. Your physical age and memories remain anchored outside the rewrite."
+    },
+    {
+      "speaker": "ELIAS",
+      "text": "They’re alive?"
+    },
+    {
+      "speaker": "TECHNICIAN",
+      "text": "In this timeline, yes. We can open a return gate. We cannot promise they will remember you."
+    },
+    {
+      "speaker": "ELIAS",
+      "text": "I don’t need the old world back. I just need the chance to meet them again."
+    },
+    {
+      "speaker": "MARA",
+      "text": "Go. We can hold the room. We will still be here when you return, if the gate allows it."
+    },
+    {
+      "speaker": "ELIAS",
+      "text": "Do not make a promise time can take away."
+    },
+    {
+      "speaker": "MARA",
+      "text": "Then take it as a decision. We are not finished."
+    },
+    {
+      "speaker": "IMANI",
+      "text": "The anchor can stabilise one route at a time. We cannot repair every history at once. We choose a fracture, enter it, resolve what we can, then return for the next."
+    },
+    {
+      "speaker": "ALEX",
+      "text": "One world at a time, then."
+    },
+    {
+      "speaker": "REN",
+      "text": "I can model an order, not guarantee one. The timeline has stopped obeying the assumptions that trained me."
+    },
+    {
+      "speaker": "MIRA",
+      "text": "We will take inventory, build what we can and keep our equipment working. If we go in unprepared, we become another lost record."
+    },
+    {
+      "speaker": "KAEL",
+      "text": "Then the next duty must be chosen with open eyes."
+    },
+    {
+      "speaker": "NYX",
+      "text": "And no one decides alone."
+    },
+    {
+      "speaker": "VEYR",
+      "text": "I will guide you through any alien signal I recognise. It does not undo what I helped start. It gives me a chance to prevent what comes next."
+    },
+    {
+      "speaker": "ELIAS",
+      "text": "That is enough for the next step. Not forgiveness. A step."
+    },
+    {
+      "speaker": "FAMILY MEMBER",
+      "text": "Can I help you?"
+    },
+    {
+      "speaker": "ELIAS",
+      "text": "I’m sorry. I think I’ve come a long way to find this house."
+    },
+    {
+      "speaker": "FAMILY MEMBER",
+      "text": "Do we know each other?"
+    },
+    {
+      "speaker": "ELIAS",
+      "text": "Not the way I remember. That is not your fault."
+    },
+    {
+      "speaker": "FAMILY MEMBER",
+      "text": "You look like you could use some rest. Would you like to come in?"
+    },
+    {
+      "speaker": "FINAL LINE",
+      "text": "He has lost the past he knew. He has not lost the chance to love."
+    }
+  ]
+}

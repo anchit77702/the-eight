@@ -1,0 +1,366 @@
+{
+  "earth": [
+    {
+      "stage": 1,
+      "type": "city",
+      "title": "Ashfall District",
+      "zone": "Port Meridian / Central Transit District",
+      "objective": "Secure the evacuation route and defeat the Breaker. Teach movement, gunfire, cover and enemy drops.",
+      "boss": "THE BREAKER",
+      "boss_hint": "Aim for the exposed joints when the siege cannon glows red."
+    },
+    {
+      "stage": 2,
+      "type": "city",
+      "title": "The Blackout Ward",
+      "zone": "Port Meridian / dark buildings and transit tunnels",
+      "objective": "Restore power through dark buildings and reopen the transit route. The power junction is guarded by an armoured control unit.",
+      "boss": "POWER CONTROL UNIT",
+      "boss_hint": "Restore local power to reveal safe routes and expose its armour."
+    },
+    {
+      "stage": 3,
+      "type": "city",
+      "title": "Glass Market",
+      "zone": "Port Meridian / market streets and rooftops",
+      "objective": "Choose between street and rooftop paths, use vertical movement and find optional caches. The sensor boss signals its lock-on visibly.",
+      "boss": "EYE OF THE CHOIR",
+      "boss_hint": "Move when the red targeting pulse commits; use rooftop access and optional caches."
+    },
+    {
+      "stage": 4,
+      "type": "road",
+      "title": "Burnline Run",
+      "zone": "Port Meridian outskirts / damaged highway",
+      "objective": "Vehicle combat prototype: drive a reinforced utility vehicle and fire mounted weapons. Protect engine, tyres and fuel line.",
+      "boss": "ROADBLOCK CRAWLER",
+      "boss_hint": "Avoid frontal armour; fire at the radiator vents during its turn."
+    },
+    {
+      "stage": 5,
+      "type": "jungle",
+      "title": "Jungle Entry",
+      "zone": "Vantara Greenbelt / outer jungle",
+      "objective": "A long side-scrolling jungle route with foliage, trunks, vines, water and readable enemy silhouettes. Ambush leader tests target recognition.",
+      "boss": "AMBUSH LEADER",
+      "boss_hint": "Read silhouettes through foliage and keep moving around the narrow trail."
+    },
+    {
+      "stage": 6,
+      "type": "jungle",
+      "title": "The Canopy Line",
+      "zone": "Vantara Greenbelt / elevated canopy",
+      "objective": "Cross roots, ledges and raised walkways; risky supply detours lead to extra resources. Canopy predator uses layered crossings.",
+      "boss": "CANOPY PREDATOR",
+      "boss_hint": "Watch which canopy layer it crosses before attacking."
+    },
+    {
+      "stage": 7,
+      "type": "jungle",
+      "title": "The Root Engine",
+      "zone": "Vantara Greenbelt / buried alien growth",
+      "objective": "Destroy feeder nodes in the jungle-growth network. Rooted biomechanical boss exposes conduits between cycles.",
+      "boss": "ROOT ENGINE",
+      "boss_hint": "Destroy feeder nodes, then attack exposed conduits during its recovery."
+    },
+    {
+      "stage": 8,
+      "type": "road",
+      "title": "Green Mile Convoy",
+      "zone": "Vantara Greenbelt / muddy switchbacks",
+      "objective": "Vehicle combat on muddy roads with traction changes and falling trees. Driver and gunner coordinate against a pursuit crawler and roadblock.",
+      "boss": "PURSUIT CRAWLER",
+      "boss_hint": "Manage traction and target the pursuit rig's exposed side."
+    },
+    {
+      "stage": 9,
+      "type": "alien_base",
+      "title": "Outer Base - Perimeter",
+      "zone": "Obsidian Array / cargo lanes",
+      "objective": "Disable alarms and fight cargo-lane guards. Gatekeeper alternates readable shield and cannon cycles.",
+      "boss": "GATEKEEPER",
+      "boss_hint": "Disable alarms and attack between shield/cannon cycles."
+    },
+    {
+      "stage": 10,
+      "type": "alien_base",
+      "title": "The Processing Halls",
+      "zone": "Obsidian Array / manufacturing",
+      "objective": "Conveyors, salvage and optional sabotage. Destroy the Graft Mechanism's repair arms to stop armour recovery.",
+      "boss": "GRAFT MECHANISM",
+      "boss_hint": "Break repair arms before damaging the protected core."
+    },
+    {
+      "stage": 11,
+      "type": "alien_base",
+      "title": "The Buried Relay",
+      "zone": "Obsidian Array / underground relay",
+      "objective": "Navigate temporal decoys and disable the underground relay. Signal boss creates false cues, but real hazards remain learnable.",
+      "boss": "SIGNAL SCRIBE",
+      "boss_hint": "Trust repeatable physical hazard cues, not false signal markers."
+    },
+    {
+      "stage": 12,
+      "type": "road",
+      "title": "Iron Road to the Airbase",
+      "zone": "Obsidian Array to Halcyon Airbase / mountain road",
+      "objective": "Armoured truck/convoy under artillery and roadblocks. Vehicle damage carries into the airbase section.",
+      "boss": "ARMOURED ROADBLOCK",
+      "boss_hint": "Protect vehicle integrity and strike weak side vents."
+    },
+    {
+      "stage": 13,
+      "type": "airbase",
+      "title": "Airbase Assault",
+      "zone": "Halcyon Airbase / hangars and tower",
+      "objective": "Search hangars, tower and repair apron. Recover aircraft, fuel and radio parts; Bastion targeting arrays are weak points.",
+      "boss": "BASTION",
+      "boss_hint": "Disable targeting arrays before crossing the runway."
+    },
+    {
+      "stage": 14,
+      "type": "airbase",
+      "title": "Flight Deck Lockdown",
+      "zone": "Halcyon Airbase / maintenance and flight deck",
+      "objective": "Protect mechanics, restore navigation and open hangar/runway. Runway Sentinel controls drone and door networks.",
+      "boss": "RUNWAY SENTINEL",
+      "boss_hint": "Protect mechanics and disable linked door/drone relays."
+    },
+    {
+      "stage": 15,
+      "type": "road",
+      "title": "Airport Breakout",
+      "zone": "Halcyon Airbase / service roads and runway",
+      "objective": "Vehicle breakout along access roads and runway lanes. Coordinate driver/gunner roles and reach the aircraft before takeoff.",
+      "boss": "FAST ATTACK VEHICLE",
+      "boss_hint": "Protect wheels and loading ramp; remove chasing drones."
+    },
+    {
+      "stage": 16,
+      "type": "flying",
+      "title": "Climb Through Fire",
+      "zone": "Earth atmosphere / ascent corridor",
+      "objective": "Side-scrolling flight stage with interceptors, heat and hull integrity. Boss uses a telegraphed lock-on pass.",
+      "boss": "INTERCEPTOR LEADER",
+      "boss_hint": "Move after the lock-on commits; protect the aircraft's nacelles."
+    },
+    {
+      "stage": 17,
+      "type": "flying",
+      "title": "The Atmospheric Wall",
+      "zone": "Upper atmosphere / layered defence",
+      "objective": "Turbulence, debris and layered defence create route risk/reward. Avoid missiles and surface-control threats.",
+      "boss": "FLAK CARRIER",
+      "boss_hint": "Prioritise the visible weapon weakpoints and choose safe flight lanes."
+    },
+    {
+      "stage": 18,
+      "type": "flying",
+      "title": "The Nation Above",
+      "zone": "Orbital approach / nation-sized mothership",
+      "objective": "Reveal mothership scale. Navigate shield gaps and debris; disable linked shield nodes to dock.",
+      "boss": "SHIELD CONTROL NETWORK",
+      "boss_hint": "Destroy linked shield nodes before docking."
+    },
+    {
+      "stage": 19,
+      "type": "mothership",
+      "title": "Outer Industrial Ward",
+      "zone": "Crown of Silence / factory and cargo districts",
+      "objective": "Fight through factory/cargo systems. Human and alien ammunition stay separate; Marshal uses local automation and barriers.",
+      "boss": "CROWN MARSHAL",
+      "boss_hint": "Disable local automation relays before committing ammunition to the Marshal."
+    },
+    {
+      "stage": 20,
+      "type": "mothership",
+      "title": "Loom Approach",
+      "zone": "Crown of Silence / temporal corridor",
+      "objective": "Temporal corridor and convergence. Access guardian protects control nodes, then First Cantor Vaelor becomes the shared final boss within this stage.",
+      "boss": "ACCESS GUARDIAN",
+      "boss_hint": "Disable control nodes. Vaelor follows as the shared final confrontation."
+    }
+  ],
+  "space": [
+    {
+      "stage": 1,
+      "type": "road",
+      "title": "The Approach Route",
+      "zone": "Approach to Halcyon launch facilities / service roads",
+      "objective": "Reach the airbase through service roads, wrecks and checkpoints. Introduce vehicle route scouting, pursuit unit and barricade gauntlet.",
+      "boss": "PURSUIT UNIT",
+      "boss_hint": "Choose clear lanes and remove the pursuing unit before it reaches the barricade."
+    },
+    {
+      "stage": 2,
+      "type": "road",
+      "title": "Runway Supply Route",
+      "zone": "Supply corridor / fuel depots and roadblocks",
+      "objective": "Longer convoy. Vehicle condition and cargo matter; fight an armoured pursuit rig.",
+      "boss": "ARMOURED PURSUIT RIG",
+      "boss_hint": "Protect cargo and avoid taking unnecessary hits."
+    },
+    {
+      "stage": 3,
+      "type": "airbase",
+      "title": "Perimeter and Hangars",
+      "zone": "Halcyon Airbase / hangars and control tower",
+      "objective": "Move through hangars, fuel lines, tower and maintenance. Disable anti-air targeting before facing the commander.",
+      "boss": "ANTI-AIR COMMANDER",
+      "boss_hint": "Take out targeting relays to make the commander vulnerable."
+    },
+    {
+      "stage": 4,
+      "type": "airbase",
+      "title": "Launch Control",
+      "zone": "Halcyon Airbase / launch control",
+      "objective": "Restore navigation, assemble the launch package and protect the runway. Optional caches; takeoff flows into flight.",
+      "boss": "RUNWAY DEFENCE NETWORK",
+      "boss_hint": "Keep the launch lane safe and disable linked door systems."
+    },
+    {
+      "stage": 5,
+      "type": "flying",
+      "title": "Atmospheric Defence",
+      "zone": "Earth atmosphere / interceptor lanes",
+      "objective": "Missiles, interceptors and flak. Visible aircraft integrity and ammunition; fight the interceptor wing leader.",
+      "boss": "INTERCEPTOR WING LEADER",
+      "boss_hint": "Read lock-on tells and prioritise aligned attack craft."
+    },
+    {
+      "stage": 6,
+      "type": "flying",
+      "title": "The Burning Exosphere",
+      "zone": "Upper atmosphere / wreckage and defence beams",
+      "objective": "Turbulence, wreckage, defence beams and risk/reward flight paths. Flak carrier has weakpoints.",
+      "boss": "FLAK CARRIER",
+      "boss_hint": "Use safe lanes and attack the carrier's exposed weapon nodes."
+    },
+    {
+      "stage": 7,
+      "type": "flying",
+      "title": "Into the Fleet",
+      "zone": "Upper atmosphere / escort docking approach",
+      "objective": "Final atmospheric layer, dock with escort, breach the blockade ship shield projector and survive the final barrage.",
+      "boss": "BLOCKADE SHIELD PROJECTOR",
+      "boss_hint": "Break the shield projector to open the escort docking route."
+    },
+    {
+      "stage": 8,
+      "type": "fleet_jump",
+      "title": "Escort to Escort",
+      "zone": "Alien escort hulls / breaking transfer bridge",
+      "objective": "Board an escort and cross a transfer bridge before it breaks apart. Fight escort captain and drones.",
+      "boss": "ESCORT CAPTAIN",
+      "boss_hint": "Keep moving as the transfer bridge fails and remove the captain's drones."
+    },
+    {
+      "stage": 9,
+      "type": "fleet_jump",
+      "title": "The Patrol Fleet",
+      "zone": "Patrol frigates / hulls and boarding ramps",
+      "objective": "Boarding ramps, external hulls and controlled leaps. Frigate relay disables reinforcements.",
+      "boss": "FRIGATE RELAY",
+      "boss_hint": "Destroy the relay before reinforcements overwhelm the boarding route."
+    },
+    {
+      "stage": 10,
+      "type": "fleet_jump",
+      "title": "The Broken Formation",
+      "zone": "Small fleet / linked external hulls",
+      "objective": "Fleet separates to prevent boarding. Traverse moving hulls and linked turrets to reach the asteroid route.",
+      "boss": "LINKED FLEET TURRETS",
+      "boss_hint": "Disable turret links and cross between moving hulls."
+    },
+    {
+      "stage": 11,
+      "type": "asteroid",
+      "title": "Shard Current",
+      "zone": "Asteroid belt / mining debris",
+      "objective": "Dense asteroid field, debris and mining equipment. Risk/reward nodes; Shard Sentinel emerges from cover.",
+      "boss": "SHARD SENTINEL",
+      "boss_hint": "Use debris as cover and expose it when it leaves its asteroid shelter."
+    },
+    {
+      "stage": 12,
+      "type": "asteroid",
+      "title": "The Black Drift",
+      "zone": "Asteroid belt / gravity anomalies",
+      "objective": "More debris and gravity anomalies. Disable Harvester anchors to escape its collection field.",
+      "boss": "ASTEROID HARVESTER",
+      "boss_hint": "Disable its anchors rather than firing at its protected centre."
+    },
+    {
+      "stage": 13,
+      "type": "major_ship",
+      "title": "Breach Deck",
+      "zone": "Sovereign-class major ship / cargo lifts and power rooms",
+      "objective": "Cargo lifts, lockers and power rooms. Deck Warden protects the breach.",
+      "boss": "DECK WARDEN",
+      "boss_hint": "Use the lifts and disable local power support."
+    },
+    {
+      "stage": 14,
+      "type": "major_ship",
+      "title": "Reactor District",
+      "zone": "Sovereign-class major ship / reactor",
+      "objective": "Disable power channels to stop reinforcements. Reactor Guardian exposes cooling conduits between heat cycles.",
+      "boss": "REACTOR GUARDIAN",
+      "boss_hint": "Attack cooling conduits between heat cycles."
+    },
+    {
+      "stage": 15,
+      "type": "major_ship",
+      "title": "Command and Escape",
+      "zone": "Sovereign-class major ship / command spine",
+      "objective": "Read command records, disable fleet control and run to the external launch bay. Command core has linked nodes.",
+      "boss": "COMMAND CORE",
+      "boss_hint": "Destroy linked nodes and escape before fleet control recovers."
+    },
+    {
+      "stage": 16,
+      "type": "flight_out",
+      "title": "Debris Escape",
+      "zone": "Outside the major ship / collapsing dock ring",
+      "objective": "Fly through debris while evading drones and a collapsing dock ring. Evasion may be better than shooting every pursuer.",
+      "boss": "PURSUIT DRONES",
+      "boss_hint": "Prioritise safe flight lanes instead of fighting every pursuer."
+    },
+    {
+      "stage": 17,
+      "type": "mothership",
+      "title": "Shadow Hull",
+      "zone": "Crown of Silence / exterior maintenance systems",
+      "objective": "Cross exterior maintenance systems at enormous scale. Veil Engine controls shield concealment.",
+      "boss": "VEIL ENGINE",
+      "boss_hint": "Use shield-cycle cues to reveal the maintenance route."
+    },
+    {
+      "stage": 18,
+      "type": "mothership",
+      "title": "Nation Hull",
+      "zone": "Crown of Silence / inhabited districts",
+      "objective": "Inhabited districts, transit, homes and factories. Avoid needless civilian harm; Marshal uses barriers and automation.",
+      "boss": "CROWN MARSHAL",
+      "boss_hint": "Disable barriers without causing avoidable civilian damage."
+    },
+    {
+      "stage": 19,
+      "type": "mothership",
+      "title": "The Unwritten Deck",
+      "zone": "Crown of Silence / conflicting temporal states",
+      "objective": "Conflicting temporal states and repeating machines. Null Regent patterns follow readable environmental cues.",
+      "boss": "NULL REGENT",
+      "boss_hint": "Learn recurring pattern cues while the environment shifts."
+    },
+    {
+      "stage": 20,
+      "type": "mothership",
+      "title": "First Cantor Vaelor",
+      "zone": "Crown of Silence / Chronal Loom",
+      "objective": "Shared final boss in Chronal Loom: defence network, broken-history arena and linked control systems. Earth anchor and Space sabotage must sync.",
+      "boss": "FIRST CANTOR VAELOR",
+      "boss_hint": "Coordinate linked control nodes with the Earth-side anchor; defeat Vaelor to stop the Second Dawn."
+    }
+  ]
+}

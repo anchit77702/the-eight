@@ -1,0 +1,19 @@
+PLACEHOLDER SPRITE ATLAS
+File: prototype_soldier_atlas.png
+Dimensions: 512x512 px
+Frame: 64x64 px
+Grid: 8 columns x 8 rows
+Filter: nearest-neighbour / pixel art
+Background: transparent
+
+Rows (0-indexed):
+0 idle       4 intended frames (remaining cells reserved)
+1 walk       6 intended frames (remaining cells reserved)
+2 run        6 intended frames (remaining cells reserved)
+3 jump       4 intended frames (remaining cells reserved)
+4 shoot      4 intended frames (remaining cells reserved)
+5 melee      4 intended frames (remaining cells reserved)
+6 crouch     2 intended frames (remaining cells reserved)
+7 reload     6 intended frames (remaining cells reserved)
+
+All current pixels are placeholders for gameplay prototyping. Production sprite art should use transparent, aligned frames, consistent feet baseline, and separate effects (muzzle flash, projectile, casing, hit spark).

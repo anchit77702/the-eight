@@ -1,0 +1,1 @@
+Public preview uses recolored built-in prototype placeholder sprites. The original supplied character reference sheets and extracted production assets are not redistributed. Replace the placeholder atlases with cleared art using the documented 8x8 64px grid.

@@ -1,0 +1,655 @@
+{
+  "version": "1.0",
+  "presentation": "2D pixel art only",
+  "scenes": [
+    {
+      "id": "prologue_signal",
+      "title": "PROLOGUE — THE SIGNAL",
+      "place": "Port Meridian and the surrounding coast, original timeline turning into invasion future",
+      "time": "17 October 2036, 03:00 UTC; cross-cut with Elias’s retrieval on 16 October 2025, 22:41 local",
+      "visual": "city",
+      "caption": "Pixel-art world map: traffic moves in a quiet city, a harbour crane turns, lights flicker across apartments. A thin red shape appears above the clouds. Radio waves animate as concentric pixel rings; the skyline briefly displays two incompatible silhouettes.",
+      "lines": [
+        {
+          "speaker": "RADIO",
+          "text": "...anyone receiving this transmission... Earth falls in our future. If this reaches you, there is still a chance."
+        },
+        {
+          "speaker": "IMANI, EMERGENCY CHANNEL",
+          "text": "All Aegis stations, confirm the temporal signature. The fleet is not just attacking the planet. It is synchronising with the Janus signal."
+        },
+        {
+          "speaker": "TECHNICIAN",
+          "text": "The signal intersects eight stable points. Different dates. Different worlds. Eight people who can be held outside the rewrite long enough to act."
+        },
+        {
+          "speaker": "IMANI",
+          "text": "Open the retrieval window. We are not asking for perfect soldiers. We are asking for people who can make decisions under pressure."
+        }
+      ],
+      "hero_id": "veteran"
+    },
+    {
+      "id": "the_veteran_a_quiet_house",
+      "title": "THE VETERAN — A QUIET HOUSE",
+      "place": "Elias’s home, outside Port Meridian, original timeline",
+      "time": "16 October 2025, 22:41 local",
+      "visual": "house",
+      "caption": "Rain crawls down the window. Elias Voss, grey-haired and bearded, cleans a conventional rifle at a wooden table. A temporal gate forms in the kitchen.",
+      "lines": [
+        {
+          "speaker": "RADIO",
+          "text": "...anyone receiving this transmission... Earth falls in our future. If this reaches you, there is still a chance."
+        },
+        {
+          "speaker": "ELIAS",
+          "text": "That radio has not worked since the winter. Who is speaking?"
+        },
+        {
+          "speaker": "RETRIEVAL OFFICER",
+          "text": "Captain Elias Voss? Step away from the table and come through the gate."
+        },
+        {
+          "speaker": "ELIAS",
+          "text": "You appear in my kitchen and give me an order. Give me a reason."
+        },
+        {
+          "speaker": "OFFICER",
+          "text": "In our year, Earth is under an alien invasion. We need soldiers who know when to move and when not to."
+        },
+        {
+          "speaker": "ELIAS",
+          "text": "I retired. I have already paid for my share of wars."
+        },
+        {
+          "speaker": "OFFICER",
+          "text": "Then this is not a request to relive one. It is a request to prevent millions of people from ever having to fight it."
+        },
+        {
+          "speaker": "ELIAS",
+          "text": "And my home?"
+        },
+        {
+          "speaker": "OFFICER",
+          "text": "We cannot promise the timeline will remain as you remember it."
+        },
+        {
+          "speaker": "ELIAS",
+          "text": "You are asking a man to leave the only quiet he has left."
+        },
+        {
+          "speaker": "OFFICER",
+          "text": "I am asking you to decide whether it is worth protecting."
+        },
+        {
+          "speaker": "ELIAS",
+          "text": "Give me a minute."
+        },
+        {
+          "speaker": "ELIAS",
+          "text": "If I go, I go because there are people still there. Not because you called me a soldier."
+        }
+      ],
+      "hero_id": "veteran"
+    },
+    {
+      "id": "alex_the_last_shot_of_the_day",
+      "title": "ALEX — THE LAST SHOT OF THE DAY",
+      "place": "Janus public range, Port Meridian, Earth",
+      "time": "14 March 2026, 16:08 local",
+      "visual": "range",
+      "caption": "Alex finishes a precision drill as a Janus demonstration triggers a power failure. A safety barrier jams and a technician is trapped.",
+      "lines": [
+        {
+          "speaker": "RANGE OFFICER",
+          "text": "Alex! Hold position. The field is unstable."
+        },
+        {
+          "speaker": "ALEX",
+          "text": "The door is jammed and she is on the wrong side of it. I have the angle."
+        },
+        {
+          "speaker": "TECHNICIAN",
+          "text": "Don’t shoot the hinge!"
+        },
+        {
+          "speaker": "ALEX",
+          "text": "I wasn’t going to. Breathe."
+        },
+        {
+          "speaker": "IMANI",
+          "text": "Alex Moreno? Your aim is excellent. Your habit of moving before telling anyone is less useful."
+        },
+        {
+          "speaker": "ALEX",
+          "text": "You crossed a broken experiment to critique my timing?"
+        },
+        {
+          "speaker": "IMANI",
+          "text": "I crossed it because the future we know is collapsing. We need your skill."
+        },
+        {
+          "speaker": "ALEX",
+          "text": "I have someone waiting for me."
+        },
+        {
+          "speaker": "IMANI",
+          "text": "Then fight for a future where you can return to them."
+        },
+        {
+          "speaker": "ALEX",
+          "text": "You can’t guarantee that."
+        },
+        {
+          "speaker": "IMANI",
+          "text": "No. I can guarantee that doing nothing lets the invasion decide for you."
+        },
+        {
+          "speaker": "ALEX",
+          "text": "Tell them I meant to come home."
+        },
+        {
+          "speaker": "IMANI",
+          "text": "Tell them yourself, if we win."
+        },
+        {
+          "speaker": "ALEX",
+          "text": "All right. But I’m not joining anyone who expects me to stand still and wait to be useful."
+        }
+      ],
+      "hero_id": "alex"
+    },
+    {
+      "id": "kael_the_gate_that_would_not_hold",
+      "title": "KAEL — THE GATE THAT WOULD NOT HOLD",
+      "place": "Halewick, Kingdom of Avarr, western gate",
+      "time": "Third day of the siege, 1289, 19:10 local",
+      "visual": "medieval",
+      "caption": "Rain streaks across a medieval stone gate. Kael holds a defensive line while civilians cross a narrow bridge.",
+      "lines": [
+        {
+          "speaker": "COMMANDER",
+          "text": "Kael! The ruler ordered the bridge destroyed. Pull back now."
+        },
+        {
+          "speaker": "KAEL",
+          "text": "There are children still crossing."
+        },
+        {
+          "speaker": "COMMANDER",
+          "text": "If the bridge stands, the enemy will follow them in."
+        },
+        {
+          "speaker": "KAEL",
+          "text": "If I break it now, the enemy need not follow. We will have killed our own."
+        },
+        {
+          "speaker": "COMMANDER",
+          "text": "You are sworn to obey!"
+        },
+        {
+          "speaker": "KAEL",
+          "text": "I am sworn to protect the people behind this gate."
+        },
+        {
+          "speaker": "IMANI",
+          "text": "Kael of Halewick. Your world is at the edge of defeat. Another world is approaching the same edge."
+        },
+        {
+          "speaker": "KAEL",
+          "text": "Who are you, and what sorcery binds the air?"
+        },
+        {
+          "speaker": "IMANI",
+          "text": "No sorcery. A machine. I need a warrior who understands what it costs to hold a line."
+        },
+        {
+          "speaker": "KAEL",
+          "text": "I will not serve a conqueror."
+        },
+        {
+          "speaker": "IMANI",
+          "text": "Neither will we. The enemy is coming for our entire history."
+        },
+        {
+          "speaker": "KAEL",
+          "text": "Then show me the enemy. I will decide whether it is a fight worthy of my oath."
+        }
+      ],
+      "hero_id": "kael"
+    },
+    {
+      "id": "ren_the_wrong_probability",
+      "title": "REN — THE WRONG PROBABILITY",
+      "place": "Meridian Relay City, far-future Earth",
+      "time": "Year 2478, 03:22 local",
+      "visual": "future_city",
+      "caption": "A cold blue city glows below a storm shield. Ren watches evacuation simulations as a route marked highest probability fails.",
+      "lines": [
+        {
+          "speaker": "FIELD OFFICER",
+          "text": "Your model gave this route an eighty-seven percent survival chance."
+        },
+        {
+          "speaker": "REN",
+          "text": "It calculated from the data available. The enemy entered through a maintenance shaft absent from the map."
+        },
+        {
+          "speaker": "FIELD OFFICER",
+          "text": "People are dead, Ren. They do not care that your assumptions were valid."
+        },
+        {
+          "speaker": "REN",
+          "text": "I know."
+        },
+        {
+          "speaker": "IMANI",
+          "text": "Ren, your records show a future where prediction has become a weapon. We need someone who understands how it fails."
+        },
+        {
+          "speaker": "REN",
+          "text": "You have selected me because I am useful or because I am guilty?"
+        },
+        {
+          "speaker": "IMANI",
+          "text": "Because you know the difference, even if you learned it too late."
+        },
+        {
+          "speaker": "REN",
+          "text": "I cannot promise a correct prediction."
+        },
+        {
+          "speaker": "IMANI",
+          "text": "I am not asking you to predict the ending. I am asking you to help us reach one."
+        },
+        {
+          "speaker": "REN",
+          "text": "Then I will come. But every probability must be stated with its uncertainty."
+        },
+        {
+          "speaker": "IMANI",
+          "text": "Agreed."
+        },
+        {
+          "speaker": "REN",
+          "text": "Good. It will be the first honest briefing I have had in years."
+        }
+      ],
+      "hero_id": "ren"
+    },
+    {
+      "id": "veyr_the_course_correction",
+      "title": "VEYR — THE COURSE CORRECTION",
+      "place": "Thren scout vessel Auralis, navigation chamber",
+      "time": "Choir Cycle 94, 10:04 shipboard time",
+      "visual": "alien_ship",
+      "caption": "Veyr watches a projection of Earth marked as a temporal anchor. A report shows a test world erased after a Loom experiment.",
+      "lines": [
+        {
+          "speaker": "THREN SECURITY",
+          "text": "Navigator Veyr! Restore the anchor coordinates."
+        },
+        {
+          "speaker": "VEYR",
+          "text": "The coordinates point to an inhabited world."
+        },
+        {
+          "speaker": "SECURITY",
+          "text": "The Choir has authorised the Second Dawn."
+        },
+        {
+          "speaker": "VEYR",
+          "text": "Authorisation does not make the dead less dead."
+        },
+        {
+          "speaker": "IMANI",
+          "text": "Veyr. You know what your fleet is preparing."
+        },
+        {
+          "speaker": "VEYR",
+          "text": "I know enough to hate it. Not enough to stop it alone."
+        },
+        {
+          "speaker": "IMANI",
+          "text": "Then help us stop it."
+        },
+        {
+          "speaker": "VEYR",
+          "text": "You will not trust me."
+        },
+        {
+          "speaker": "IMANI",
+          "text": "Trust is not a prerequisite for telling the truth."
+        },
+        {
+          "speaker": "VEYR",
+          "text": "And if I have already helped you lose?"
+        },
+        {
+          "speaker": "IMANI",
+          "text": "Then you can help us prevent the next loss."
+        },
+        {
+          "speaker": "VEYR",
+          "text": "I will come. But I will not ask you to forgive me."
+        },
+        {
+          "speaker": "IMANI",
+          "text": "Good. We need your knowledge, not a clean conscience."
+        }
+      ],
+      "hero_id": "veyr"
+    },
+    {
+      "id": "mira_the_perfect_machine",
+      "title": "MIRA — THE PERFECT MACHINE",
+      "place": "Janus Annex, fabrication lab, Earth",
+      "time": "7 September 2035, 16:45 local",
+      "visual": "lab",
+      "caption": "Mira’s portable fabrication unit overheats. Its prioritisation display has diverted scarce power away from a medical supply request.",
+      "lines": [
+        {
+          "speaker": "LAB TECH",
+          "text": "The system followed the priority rules you approved."
+        },
+        {
+          "speaker": "MIRA",
+          "text": "That does not make the result acceptable. The model counted demand. It did not count what happens when a patient has no alternative."
+        },
+        {
+          "speaker": "LAB TECH",
+          "text": "You can fix it tomorrow."
+        },
+        {
+          "speaker": "MIRA",
+          "text": "People don’t get tomorrow because a spreadsheet needs another pass."
+        },
+        {
+          "speaker": "IMANI",
+          "text": "Mira Chen. We need someone who can build tools from whatever a battlefield leaves behind."
+        },
+        {
+          "speaker": "MIRA",
+          "text": "You want me to engineer weapons? I’m not a soldier."
+        },
+        {
+          "speaker": "IMANI",
+          "text": "You will carry a gun. You will also make a difference when a gun is not enough."
+        },
+        {
+          "speaker": "MIRA",
+          "text": "I will not build something whose risks are hidden from the people using it."
+        },
+        {
+          "speaker": "IMANI",
+          "text": "Then make us show you the risks."
+        },
+        {
+          "speaker": "MIRA",
+          "text": "And I get to repair my own mistakes?"
+        },
+        {
+          "speaker": "IMANI",
+          "text": "You get to own them. That is not the same as being able to erase them."
+        },
+        {
+          "speaker": "MIRA",
+          "text": "Fine. But if your machine eats a screwdriver, I am billing you for it."
+        }
+      ],
+      "hero_id": "mira"
+    },
+    {
+      "id": "nyx_the_archive",
+      "title": "NYX — THE ARCHIVE",
+      "place": "Blackwater Annex, covert operations site",
+      "time": "8 June 2011, 02:17 local",
+      "visual": "server",
+      "caption": "Nyx carries a storage core through a dark server corridor containing evidence and informant identities.",
+      "lines": [
+        {
+          "speaker": "HANDLER, RADIO",
+          "text": "Destroy the complete archive. No copies."
+        },
+        {
+          "speaker": "NYX",
+          "text": "The archive has names in it. Some belong to the people we’re trying to save."
+        },
+        {
+          "speaker": "HANDLER",
+          "text": "Orders are orders."
+        },
+        {
+          "speaker": "NYX",
+          "text": "That is what people say when they don’t want their name attached to the result."
+        },
+        {
+          "speaker": "IMANI",
+          "text": "Nyx. We need someone who can enter a locked system without turning the whole place into a battlefield."
+        },
+        {
+          "speaker": "NYX",
+          "text": "And what do you need to hide from me?"
+        },
+        {
+          "speaker": "IMANI",
+          "text": "Nothing that you are not entitled to ask about. I cannot promise every answer, but I will not call uncertainty certainty."
+        },
+        {
+          "speaker": "NYX",
+          "text": "That sounds like a promise designed to survive its own failure."
+        },
+        {
+          "speaker": "IMANI",
+          "text": "It is a limit, not a promise."
+        },
+        {
+          "speaker": "NYX",
+          "text": "Better. I’ll come. If the mission requires silence, tell me what the silence protects."
+        },
+        {
+          "speaker": "IMANI",
+          "text": "Agreed."
+        },
+        {
+          "speaker": "NYX",
+          "text": "And if you lie, I leave."
+        },
+        {
+          "speaker": "IMANI",
+          "text": "If we are still alive, we can argue about it."
+        }
+      ],
+      "hero_id": "nyx"
+    },
+    {
+      "id": "mara_the_road_that_stayed_open",
+      "title": "MARA — THE ROAD THAT STAYED OPEN",
+      "place": "Halden Corridor, evacuation front",
+      "time": "23 May 2018, 04:50 local",
+      "visual": "evacuation",
+      "caption": "Mara holds the flank of a civilian evacuation route while her unit withdraws. Civilians are still crossing the road.",
+      "lines": [
+        {
+          "speaker": "COMMAND, RADIO",
+          "text": "All units withdraw. Corridor is lost."
+        },
+        {
+          "speaker": "MARA",
+          "text": "I still have civilians on the road."
+        },
+        {
+          "speaker": "COMMAND",
+          "text": "You are ordered to withdraw."
+        },
+        {
+          "speaker": "MARA",
+          "text": "Then record that you ordered me to leave them."
+        },
+        {
+          "speaker": "IMANI",
+          "text": "Mara, the war I am fighting will put every road on Earth in this position."
+        },
+        {
+          "speaker": "MARA",
+          "text": "I don’t work for a commander who thinks a map is the same as a battlefield."
+        },
+        {
+          "speaker": "IMANI",
+          "text": "Then don’t trust the map. Come and see the battlefield."
+        },
+        {
+          "speaker": "MARA",
+          "text": "You’re asking me to leave my people."
+        },
+        {
+          "speaker": "IMANI",
+          "text": "Your temporal window is closing. We can’t take the whole unit. You can help stop the cause of this attack."
+        },
+        {
+          "speaker": "MARA",
+          "text": "That is a cruel choice."
+        },
+        {
+          "speaker": "IMANI",
+          "text": "Yes."
+        },
+        {
+          "speaker": "MARA",
+          "text": "At least you said it plainly."
+        }
+      ],
+      "hero_id": "mara"
+    },
+    {
+      "id": "aegis_briefing",
+      "title": "ACT I — AEGIS ASSEMBLES",
+      "place": "Aegis Temporal Containment Facility, Port Meridian, Earth",
+      "time": "17 October 2036, 05:28 UTC",
+      "visual": "briefing",
+      "caption": "All Eight gather in a damaged pixel-art briefing room. A live map shows the fleet above Earth, the evacuation routes, and two connected operation paths.",
+      "lines": [
+        {
+          "speaker": "IMANI",
+          "text": "You have been taken from different points in time. I will not pretend that is a small thing. You are here because a temporal system has put our world in danger, and you have each lived through a kind of failure we need to understand."
+        },
+        {
+          "speaker": "MARA",
+          "text": "You mean we were convenient."
+        },
+        {
+          "speaker": "IMANI",
+          "text": "I mean you were reachable, capable and willing to make a choice after hearing the risk. I will tell you what we know. I will also tell you what we do not know."
+        },
+        {
+          "speaker": "REN",
+          "text": "Then start with the uncertainty. What does the enemy want?"
+        },
+        {
+          "speaker": "IMANI",
+          "text": "We know they are targeting communications, power and military coordination. We know a ship in their fleet is generating a temporal signature linked to Project Janus. We do not yet know the final purpose."
+        },
+        {
+          "speaker": "VEYR",
+          "text": "I know the name of the operation. The Choir calls it the Second Dawn."
+        },
+        {
+          "speaker": "ALEX",
+          "text": "And you thought to mention that now?"
+        },
+        {
+          "speaker": "VEYR",
+          "text": "I have not yet told you what it means. I will not hide that I served the fleet, but I will not pretend you have reason to trust me."
+        },
+        {
+          "speaker": "NYX",
+          "text": "At least he understands the difference between a fact and a plea."
+        },
+        {
+          "speaker": "KAEL",
+          "text": "What oath do you ask of us?"
+        },
+        {
+          "speaker": "IMANI",
+          "text": "None that binds your conscience. I ask you to fight to keep Earth from being overwritten. You may challenge an order. You may ask why. You may not conceal a danger from the people who must face it with you."
+        },
+        {
+          "speaker": "ELIAS",
+          "text": "Good. Then we begin with the map and the evacuation routes."
+        },
+        {
+          "speaker": "MIRA",
+          "text": "And supplies. If you expect us to cross an occupied world, I need benches, salvage and time to make what the factories no longer provide."
+        },
+        {
+          "speaker": "IMANI",
+          "text": "You will have safe pockets between sectors. They are not infinite. Once you move forward, the route behind you will be sealed."
+        },
+        {
+          "speaker": "ALEX",
+          "text": "No backtracking?"
+        },
+        {
+          "speaker": "IMANI",
+          "text": "No farming a cleared route while the next one collapses. Every round of ammunition and every medical kit will matter."
+        },
+        {
+          "speaker": "MARA",
+          "text": "At least that sounds like a battlefield, not a briefing room fantasy."
+        },
+        {
+          "speaker": "IMANI",
+          "text": "Earth crew: Elias, Alex, Mira and Mara. Your objectives are the ground bases, the road network, and the airbase needed to launch the anchor craft."
+        },
+        {
+          "speaker": "IMANI",
+          "text": "Space crew: Kael, Ren, Veyr and Nyx. Your objectives are the fleet’s command relays, escort ships, the Sovereign Sable and the Crown of Silence."
+        },
+        {
+          "speaker": "ALEX",
+          "text": "You put the old soldier and the heavy veteran together, and me with the engineer. That is either brilliant or cruel."
+        },
+        {
+          "speaker": "MARA",
+          "text": "I am not anyone’s babysitter."
+        },
+        {
+          "speaker": "ELIAS",
+          "text": "Good. I am not asking you to be one."
+        },
+        {
+          "speaker": "MIRA",
+          "text": "Alex, if you touch my fabrication kit without asking, I will remove your fingers from the inventory list."
+        },
+        {
+          "speaker": "ALEX",
+          "text": "I like her. She is the only one who threatened me with paperwork."
+        },
+        {
+          "speaker": "KAEL",
+          "text": "I will not be led by a hidden blade."
+        },
+        {
+          "speaker": "NYX",
+          "text": "I have no interest in leading you. I have an interest in you not shouting at guards while I’m trying to open their door."
+        },
+        {
+          "speaker": "REN",
+          "text": "Veyr and I will need to verify the fleet data. His knowledge is useful but biased by his history."
+        },
+        {
+          "speaker": "VEYR",
+          "text": "Your predictions are useful but biased by the future you remember."
+        },
+        {
+          "speaker": "REN",
+          "text": "That is a fair objection."
+        },
+        {
+          "speaker": "IMANI",
+          "text": "Your pairings are not verdicts. They are responsibilities. You will disagree. Make the disagreement useful."
+        }
+      ]
+    }
+  ]
+}

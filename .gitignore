@@ -1,0 +1,7 @@
+.godot/
+.import/
+*.tmp
+*.log
+.env
+.env.*
+export_presets.cfg
