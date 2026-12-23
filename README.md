@@ -1,5 +1,7 @@
 # The Eight — Fracture of Tomorrow
 
+[Tagged release: v1.5-preview](https://github.com/anchit77702/the-eight/releases/tag/v1.5-preview) — Download the tagged Godot source preview. It is not an exported executable.
+
 **Godot 4.x · 2D pixel-art action adventure · v1.5 public prototype**
 
 Eight characters from different eras form two crews. Their alternating Earth and Space campaigns combine platform combat, dialogue-driven transitions, scarce resources and cooperative squad behavior.
